@@ -1,0 +1,17 @@
+loading engine...
+[14:14:22] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "local", max batch size will be set to 1, max KV cache token capacity will be set to 8192, prefill chunk size will be set to 512. 
+[14:14:22] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "interactive", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[14:14:22] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "server", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[14:14:22] /opt/mlc-llm/cpp/serve/config.cc:879: The actual engine mode is "local". So max batch size is 1, max KV cache token capacity is 8192, prefill chunk size is 512.
+[14:14:22] /opt/mlc-llm/cpp/serve/config.cc:884: Estimated total single GPU memory usage: 5341.262 MB (Parameters: 4085.792 MB. KVCache: 504.123 MB. Temporary buffer: 751.347 MB). The actual usage might be slightly larger than the estimated number.
+engine ready
+warmup ok, prompt_tokens=53
+ignore_eos 不支持(TypeError)，改用普通生成
+max_tokens=  64  completion=  64  time=  4.03s  tps= 15.88
+ignore_eos 不支持(TypeError)，改用普通生成
+max_tokens= 128  completion=  72  time=  4.53s  tps= 15.90
+ignore_eos 不支持(TypeError)，改用普通生成
+max_tokens= 256  completion= 256  time= 16.08s  tps= 15.92
+----------------------------------------------
+拟合: 时间 = 0.012s + 0.0628s/token  →  纯解码 15.93 tok/s
+固定开销(prefill): 0.012s

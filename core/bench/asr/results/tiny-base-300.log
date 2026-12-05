@@ -1,0 +1,399 @@
+2026-12-05 01:02:40,722 - modelscope - INFO - Got 6 files, start to download ...
+Downloading Model from https://www.modelscope.cn to directory: ~/models/fw-tiny
+Processing 6 items:   0%|          | 0.00/6.00 [00:00<?, ?it/s]
+Downloading [README.md]:   0%|          | 0.00/1.94k [00:00<?, ?B/s][A
+
+Downloading [config.json]:   0%|          | 0.00/2.20k [00:00<?, ?B/s][A[A
+
+
+Downloading [configuration.json]:   0%|          | 0.00/86.0 [00:00<?, ?B/s][A[A[A
+
+
+
+Downloading [model.bin]:   0%|          | 0.00/72.0M [00:00<?, ?B/s][A[A[A[A
+
+
+
+
+Downloading [tokenizer.json]:   0%|          | 0.00/2.10M [00:00<?, ?B/s][A[A[A[A[A
+
+
+
+
+
+Downloading [vocabulary.txt]:   0%|          | 0.00/449k [00:00<?, ?B/s][A[A[A[A[A[A
+
+
+Downloading [configuration.json]: 100%|██████████| 86.0/86.0 [00:00<00:00, 117B/s][A[A[ADownloading [configuration.json]: 100%|██████████| 86.0/86.0 [00:00<00:00, 117B/s]
+Processing 6 items:  17%|█▋        | 1.00/6.00 [00:00<00:03, 1.35it/s]
+Downloading [README.md]: 100%|██████████| 1.94k/1.94k [00:00<00:00, 2.67kB/s][A
+
+Downloading [config.json]: 100%|██████████| 2.20k/2.20k [00:00<00:00, 3.01kB/s][A[ADownloading [README.md]: 100%|██████████| 1.94k/1.94k [00:00<00:00, 2.66kB/s]
+Downloading [config.json]: 100%|██████████| 2.20k/2.20k [00:00<00:00, 3.01kB/s]
+
+
+
+
+Downloading [model.bin]:   1%|▏         | 1.00M/72.0M [00:00<00:57, 1.29MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:   6%|▌         | 4.00M/72.0M [00:00<00:12, 5.75MB/s][A[A[A[A
+
+
+
+
+
+Downloading [vocabulary.txt]: 100%|██████████| 449k/449k [00:01<00:00, 455kB/s][A[A[A[A[A[ADownloading [vocabulary.txt]: 100%|██████████| 449k/449k [00:01<00:00, 455kB/s]
+Processing 6 items:  67%|██████▋   | 4.00/6.00 [00:01<00:00, 4.63it/s]
+
+
+
+Downloading [model.bin]:  10%|▉         | 7.00M/72.0M [00:01<00:06, 10.2MB/s][A[A[A[A
+
+
+
+
+Downloading [tokenizer.json]:  48%|████▊     | 1.00M/2.10M [00:01<00:01, 961kB/s][A[A[A[A[A
+
+
+
+Downloading [model.bin]:  14%|█▍        | 10.0M/72.0M [00:01<00:04, 14.2MB/s][A[A[A[ADownloading [tokenizer.json]: 100%|██████████| 2.10M/2.10M [00:01<00:00, 1.92MB/s]
+Processing 6 items:  83%|████████▎ | 5.00/6.00 [00:01<00:00, 5.17it/s]
+
+
+
+Downloading [model.bin]:  18%|█▊        | 13.0M/72.0M [00:01<00:03, 17.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  22%|██▏       | 16.0M/72.0M [00:01<00:02, 20.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  28%|██▊       | 20.0M/72.0M [00:01<00:02, 22.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  32%|███▏      | 23.0M/72.0M [00:01<00:02, 24.7MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  36%|███▌      | 26.0M/72.0M [00:01<00:01, 25.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  40%|████      | 29.0M/72.0M [00:01<00:01, 26.5MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  44%|████▍     | 32.0M/72.0M [00:01<00:01, 27.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  49%|████▊     | 35.0M/72.0M [00:02<00:01, 28.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  53%|█████▎    | 38.0M/72.0M [00:02<00:01, 29.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  57%|█████▋    | 41.0M/72.0M [00:02<00:01, 29.7MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  61%|██████    | 44.0M/72.0M [00:02<00:01, 28.5MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  65%|██████▌   | 47.0M/72.0M [00:02<00:00, 29.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  69%|██████▉   | 50.0M/72.0M [00:02<00:00, 29.7MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  74%|███████▎  | 53.0M/72.0M [00:02<00:00, 28.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  78%|███████▊  | 56.0M/72.0M [00:02<00:00, 27.5MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  83%|████████▎ | 60.0M/72.0M [00:02<00:00, 27.5MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  89%|████████▉ | 64.0M/72.0M [00:03<00:00, 28.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  93%|█████████▎| 67.0M/72.0M [00:03<00:00, 28.5MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  97%|█████████▋| 70.0M/72.0M [00:03<00:00, 26.0MB/s][A[A[A[ADownloading [model.bin]: 100%|██████████| 72.0M/72.0M [00:03<00:00, 22.0MB/s]
+Processing 6 items: 100%|██████████| 6.00/6.00 [00:03<00:00, 1.27it/s]Systran/faster-whisper-tiny ~/models/fw-tiny
+Processing 6 items: 100%|██████████| 6.00/6.00 [00:03<00:00, 1.74it/s]
+2026-12-05 01:02:44,169 - modelscope - INFO - Download model 'Systran/faster-whisper-tiny' successfully.
+Downloading Model from https://www.modelscope.cn to directory: ~/models/fw-base
+2026-12-05 01:02:45,800 - modelscope - INFO - Got 6 files, start to download ...
+Processing 6 items:   0%|          | 0.00/6.00 [00:00<?, ?it/s]
+Downloading [README.md]:   0%|          | 0.00/1.94k [00:00<?, ?B/s][A
+
+Downloading [configuration.json]:   0%|          | 0.00/86.0 [00:00<?, ?B/s][A[A
+
+
+Downloading [config.json]:   0%|          | 0.00/2.25k [00:00<?, ?B/s][A[A[A
+
+
+
+Downloading [model.bin]:   0%|          | 0.00/138M [00:00<?, ?B/s][A[A[A[A
+
+
+
+
+Downloading [tokenizer.json]:   0%|          | 0.00/2.10M [00:00<?, ?B/s][A[A[A[A[A
+
+
+
+
+
+Downloading [vocabulary.txt]:   0%|          | 0.00/449k [00:00<?, ?B/s][A[A[A[A[A[A
+
+
+
+Downloading [model.bin]:   1%|          | 1.00M/138M [00:00<02:14, 1.07MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:   3%|▎         | 4.00M/138M [00:01<00:29, 4.81MB/s][A[A[A[A
+
+
+Downloading [config.json]: 100%|██████████| 2.25k/2.25k [00:01<00:00, 2.08kB/s][A[A[ADownloading [config.json]: 100%|██████████| 2.25k/2.25k [00:01<00:00, 2.07kB/s]
+Processing 6 items:  17%|█▋        | 1.00/6.00 [00:01<00:05, 1.12s/it]
+
+
+
+Downloading [model.bin]:   5%|▌         | 7.00M/138M [00:01<00:16, 8.61MB/s][A[A[A[A
+
+Downloading [configuration.json]: 100%|██████████| 86.0/86.0 [00:01<00:00, 70.0B/s][A[ADownloading [configuration.json]: 100%|██████████| 86.0/86.0 [00:01<00:00, 69.9B/s]
+Processing 6 items:  33%|███▎      | 2.00/6.00 [00:01<00:02, 1.89it/s]
+
+
+
+
+
+Downloading [vocabulary.txt]: 100%|██████████| 449k/449k [00:01<00:00, 367kB/s][A[A[A[A[A[ADownloading [vocabulary.txt]: 100%|██████████| 449k/449k [00:01<00:00, 367kB/s]
+
+
+
+
+Downloading [model.bin]:   7%|▋         | 10.0M/138M [00:01<00:11, 12.1MB/s][A[A[A[A
+
+
+
+
+Downloading [tokenizer.json]:  48%|████▊     | 1.00M/2.10M [00:01<00:01, 747kB/s][A[A[A[A[A
+
+
+
+Downloading [model.bin]:   9%|▉         | 13.0M/138M [00:01<00:08, 15.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  12%|█▏        | 16.0M/138M [00:01<00:07, 17.9MB/s][A[A[A[A
+
+
+
+
+Downloading [tokenizer.json]:  95%|█████████▌| 2.00M/2.10M [00:01<00:00, 1.52MB/s][A[A[A[A[ADownloading [tokenizer.json]: 100%|██████████| 2.10M/2.10M [00:01<00:00, 1.34MB/s]
+Processing 6 items:  67%|██████▋   | 4.00/6.00 [00:01<00:00, 3.04it/s]
+
+
+
+Downloading [model.bin]:  14%|█▎        | 19.0M/138M [00:01<00:06, 20.2MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  16%|█▌        | 22.0M/138M [00:01<00:05, 22.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  18%|█▊        | 25.0M/138M [00:01<00:05, 23.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  20%|██        | 28.0M/138M [00:02<00:04, 24.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  22%|██▏       | 31.0M/138M [00:02<00:04, 24.6MB/s][A[A[A[A
+Downloading [README.md]: 100%|██████████| 1.94k/1.94k [00:02<00:00, 874B/s][ADownloading [README.md]: 100%|██████████| 1.94k/1.94k [00:02<00:00, 874B/s]
+Processing 6 items:  83%|████████▎ | 5.00/6.00 [00:02<00:00, 2.37it/s]
+
+
+
+Downloading [model.bin]:  25%|██▍       | 34.0M/138M [00:02<00:04, 25.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  27%|██▋       | 37.0M/138M [00:02<00:04, 25.6MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  29%|██▉       | 40.0M/138M [00:02<00:03, 26.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  31%|███       | 43.0M/138M [00:02<00:03, 26.6MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  33%|███▎      | 46.0M/138M [00:02<00:03, 27.2MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  35%|███▌      | 49.0M/138M [00:02<00:03, 26.6MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  38%|███▊      | 52.0M/138M [00:03<00:03, 26.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  40%|███▉      | 55.0M/138M [00:03<00:03, 26.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  42%|████▏     | 58.0M/138M [00:03<00:03, 25.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  44%|████▍     | 61.0M/138M [00:03<00:03, 25.9MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  46%|████▌     | 64.0M/138M [00:03<00:02, 26.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  48%|████▊     | 67.0M/138M [00:03<00:02, 26.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  51%|█████▏    | 71.0M/138M [00:03<00:02, 26.9MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  53%|█████▎    | 74.0M/138M [00:03<00:02, 27.2MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  56%|█████▌    | 77.0M/138M [00:04<00:02, 24.6MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  58%|█████▊    | 80.0M/138M [00:04<00:02, 25.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  60%|█████▉    | 83.0M/138M [00:04<00:02, 26.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  62%|██████▏   | 86.0M/138M [00:04<00:02, 26.9MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  64%|██████▍   | 89.0M/138M [00:04<00:01, 27.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  66%|██████▋   | 92.0M/138M [00:04<00:01, 26.9MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  69%|██████▊   | 95.0M/138M [00:04<00:01, 26.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  71%|███████   | 98.0M/138M [00:04<00:01, 26.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  74%|███████▎  | 102M/138M [00:04<00:01, 27.6MB/s] [A[A[A[A
+
+
+
+Downloading [model.bin]:  76%|███████▌  | 105M/138M [00:05<00:01, 28.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  78%|███████▊  | 108M/138M [00:05<00:01, 26.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  80%|████████  | 111M/138M [00:05<00:01, 27.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  82%|████████▏ | 114M/138M [00:05<00:00, 27.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  84%|████████▍ | 117M/138M [00:05<00:00, 27.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  87%|████████▋ | 120M/138M [00:05<00:00, 27.4MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  89%|████████▉ | 123M/138M [00:05<00:00, 27.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  91%|█████████ | 126M/138M [00:05<00:00, 26.3MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  93%|█████████▎| 129M/138M [00:06<00:00, 25.1MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  95%|█████████▌| 132M/138M [00:06<00:00, 24.0MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]:  97%|█████████▋| 135M/138M [00:06<00:00, 24.8MB/s][A[A[A[A
+
+
+
+Downloading [model.bin]: 100%|█████████▉| 138M/138M [00:06<00:00, 25.5MB/s][A[A[A[ADownloading [model.bin]: 100%|██████████| 138M/138M [00:06<00:00, 22.5MB/s]
+Processing 6 items: 100%|██████████| 6.00/6.00 [00:06<00:00, 1.57s/it]Systran/faster-whisper-base ~/models/fw-base
+Processing 6 items: 100%|██████████| 6.00/6.00 [00:06<00:00, 1.08s/it]
+2026-12-05 01:02:52,256 - modelscope - INFO - Download model 'Systran/faster-whisper-base' successfully.
+=== tiny ===
+编辑距离        979
+CER（语料级）   22.40%
+CER（句级均值） 23.11%
+音频            24.8 min
+解码            3.50 min
+RTF             0.141（7.09 倍实时）
+空输出          0 条
+混繁体          79 条（26.3%）opencc=on
+结果            ~/asr_cer/tiny-300/fw-tiny-beam5-int8-summary.json / -hyp.csv
+=== base ===
+编辑距离        746
+CER（语料级）   17.07%
+CER（句级均值） 17.80%
+音频            24.8 min
+解码            5.96 min
+RTF             0.240（4.17 倍实时）
+空输出          0 条
+混繁体          62 条（20.7%）opencc=on
+结果            ~/asr_cer/base-300/fw-base-beam5-int8-summary.json / -hyp.csv

@@ -1,0 +1,22 @@
+=== O3 编译开始 13:11:16 ===
+[2026-12-04 05:13:50] INFO pipeline.py:56: Compilation complete! Exporting to disk
+[2026-12-04 05:15:42] INFO model_metadata.py:94: [92mTotal memory usage without KV cache:[0m: 4456.79 MB (Parameters: 4085.79 MB. Temporary buffer: 371.00 MB)
+[2026-12-04 05:15:42] INFO model_metadata.py:102: To reduce memory usage, tweak `prefill_chunk_size`, `context_window_size` and `sliding_window_size`
+[2026-12-04 05:15:42] INFO compile.py:208: Generated: [1m/models/mlc-7b-o3.so[0m
+=== 编译结束 13:15:44 ===
+-rwxr-xr-x 1 root root 21M 12月  4 13:15 ~/models/mlc-7b-o3.so
+=== O3 测速 + GPU 频率采样 ===
+lib = /models/mlc-7b-o3.so
+[05:15:57] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "local", max batch size will be set to 1, max KV cache token capacity will be set to 8192, prefill chunk size will be set to 512. 
+[05:15:57] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "interactive", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[05:15:57] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "server", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[05:15:57] /opt/mlc-llm/cpp/serve/config.cc:879: The actual engine mode is "local". So max batch size is 1, max KV cache token capacity is 8192, prefill chunk size is 512.
+[05:15:57] /opt/mlc-llm/cpp/serve/config.cc:884: Estimated total single GPU memory usage: 5341.262 MB (Parameters: 4085.792 MB. KVCache: 504.123 MB. Temporary buffer: 751.347 MB). The actual usage might be slightly larger than the estimated number.
+engine ready
+max_tokens= 128 completion= 128 time=  8.04s  tps= 15.92
+max_tokens= 256 completion= 112 time=  7.02s  tps= 15.96
+=== GPU 频率分布（Hz）===
+     80 1020000000
+=== OC 计数 ===
+oc=0/0/5
+O3_DONE

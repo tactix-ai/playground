@@ -1,0 +1,23 @@
+{
+  "model": "~/models/fw-small",
+  "beam_size": 5,
+  "compute_type": "int8",
+  "cpu_threads": 4,
+  "utterances": 1000,
+  "ref_chars": 14406,
+  "edit_distance": 1447,
+  "cer": 0.10044425933638762,
+  "cer_macro": 0.1023630434643656,
+  "audio_minutes": 83.23679062500001,
+  "decode_minutes": 61.42057226498922,
+  "rtf": 0.7379017355642934,
+  "rtf_x_realtime": 1.355193993730443,
+  "empty_hypotheses": 0,
+  "hypotheses_with_traditional_hint": 155,
+  "opencc": true,
+  "model_load_s": 1.0,
+  "wall_minutes": 61.42874678770701,
+  "manifest": "/tmp/aishell_test.csv",
+  "limit": 1000,
+  "seed": 20261204
+}

@@ -1,0 +1,22 @@
+改成 max_batch_size=1, prefill_chunk_size=512
+[2026-11-28 15:57:48] INFO pipeline.py:56: Compilation complete! Exporting to disk
+[2026-11-28 15:59:40] INFO model_metadata.py:94: [92mTotal memory usage without KV cache:[0m: 4456.79 MB (Parameters: 4085.79 MB. Temporary buffer: 371.00 MB)
+[2026-11-28 15:59:40] INFO model_metadata.py:102: To reduce memory usage, tweak `prefill_chunk_size`, `context_window_size` and `sliding_window_size`
+[2026-11-28 15:59:40] INFO compile.py:208: Generated: [1m/models/mlc-7b-q4f16_1-cuda.so[0m
+RECOMPILE_DONE
+loading engine...
+[15:59:54] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "local", max batch size will be set to 1, max KV cache token capacity will be set to 8192, prefill chunk size will be set to 512. 
+[15:59:54] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "interactive", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[15:59:54] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "server", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[15:59:54] /opt/mlc-llm/cpp/serve/config.cc:879: The actual engine mode is "local". So max batch size is 1, max KV cache token capacity is 8192, prefill chunk size is 512.
+[15:59:54] /opt/mlc-llm/cpp/serve/config.cc:884: Estimated total single GPU memory usage: 5341.262 MB (Parameters: 4085.792 MB. KVCache: 504.123 MB. Temporary buffer: 751.347 MB). The actual usage might be slightly larger than the estimated number.
+engine ready
+warmup ok, prompt_tokens=375
+max_tokens=  64  completion=  24  time=  1.53s  tps= 15.70
+max_tokens= 128  completion=  24  time=  1.53s  tps= 15.71
+max_tokens= 256  completion=  22  time=  1.40s  tps= 15.71
+--------------------------------------------------
+线性拟合: 总时间 = -0.01s(固定开销) + 0.0641s/token
+纯解码速度 = 15.60 tok/s
+固定开销(prefill等) = -0.01s
+BENCH_DONE

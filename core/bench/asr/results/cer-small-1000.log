@@ -1,0 +1,21 @@
+exit=0
+[700/1000] CER=9.55% RTF=0.745 audio=57.9min wall=43.1min
+[750/1000] CER=9.67% RTF=0.739 audio=62.5min wall=46.2min
+[800/1000] CER=9.72% RTF=0.736 audio=67.0min wall=49.3min
+[850/1000] CER=9.93% RTF=0.737 audio=71.1min wall=52.4min
+[900/1000] CER=10.09% RTF=0.733 audio=75.6min wall=55.5min
+[950/1000] CER=10.18% RTF=0.734 audio=79.6min wall=58.5min
+[1000/1000] CER=10.04% RTF=0.738 audio=83.2min wall=61.4min
+
+=== 汇总 ===
+utterances      1000
+参考字数        14406
+编辑距离        1447
+CER（语料级）   10.04%
+CER（句级均值） 10.24%
+音频            83.2 min
+解码            61.42 min
+RTF             0.738（1.36 倍实时）
+空输出          0 条
+混繁体          155 条（15.5%）opencc=on
+结果            ~/asr_cer/small-1000/fw-small-beam5-int8-summary.json / -hyp.csv

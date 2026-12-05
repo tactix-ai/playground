@@ -1,0 +1,17 @@
+配置: max_batch_size=1, prefill_chunk_size=256
+=== 重编译 13:36:27 ===
+[2026-12-04 05:40:53] INFO model_metadata.py:94: [92mTotal memory usage without KV cache:[0m: 4271.29 MB (Parameters: 4085.79 MB. Temporary buffer: 185.50 MB)
+[2026-12-04 05:40:53] INFO compile.py:208: Generated: [1m/models/mlc-7b-repro.so[0m
+=== 编译结束 13:40:55 ===
+=== 复现官方测试 13:40:55 ===
+loading engine (ctx=2048, prefill=256)...
+engine ready
+warmup done
+prompt1  tokens=128  ttft=0.088s  decode= 16.11 tok/s
+prompt2  tokens=128  ttft=0.263s  decode= 16.20 tok/s
+prompt3  tokens=128  ttft=0.261s  decode= 16.22 tok/s
+prompt4  tokens=128  ttft=0.261s  decode= 16.23 tok/s
+
+平均 decode = 16.19 tok/s
+对照：官方 21.75 / 上轮 chat 方式 15.92
+REPRO_DONE 14:01:35

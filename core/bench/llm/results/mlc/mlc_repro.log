@@ -1,0 +1,6 @@
+loading engine...
+[05:21:54] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "local", max batch size will be set to 1, max KV cache token capacity will be set to 8192, prefill chunk size will be set to 512. 
+[05:21:54] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "interactive", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[05:21:54] /opt/mlc-llm/cpp/serve/config.cc:798: Under mode "server", max batch size will be set to 1, max KV cache token capacity will be set to 28955, prefill chunk size will be set to 512. 
+[05:21:54] /opt/mlc-llm/cpp/serve/config.cc:879: The actual engine mode is "local". So max batch size is 1, max KV cache token capacity is 8192, prefill chunk size is 512.
+[05:21:54] /opt/mlc-llm/cpp/serve/config.cc:884: Estimated total single GPU memory usage: 5341.262 MB (Parameters: 4085.792 MB. KVCache: 504.123 MB. Temporary buffer: 751.347 MB). The actual usage might be slightly larger than the estimated number.

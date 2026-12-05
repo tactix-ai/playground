@@ -1,0 +1,16 @@
+# 第三条路的两条证据复现  2026-12-05 22:46:09
+
+## 1) pip install mlc-llm（aarch64）
+ERROR: Could not find a version that satisfies the requirement mlc-llm (from versions: none)
+
+[notice] A new release of pip is available: 25.3 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+ERROR: No matching distribution found for mlc-llm
+exit=0
+
+## 2) docker.io / registry-1
+https://docker.io                      http=000 time=0.543393s
+https://registry-1.docker.io/v2/       http=000 time=2.566366s
+
+## 3) 国内镜像
+https://docker.m.daocloud.io/v2/       http=401

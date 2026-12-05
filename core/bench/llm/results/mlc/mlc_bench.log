@@ -1,0 +1,37 @@
+loading engine...
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:723: temp_buffer = 2968.000
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:724: kv_aux workspace = 80.454
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:725: model workspace = 28.035
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:726: logit processor workspace = 9.354
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:723: temp_buffer = 2968.000
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:724: kv_aux workspace = 80.453
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:725: model workspace = 28.015
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:726: logit processor workspace = 2.338
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:723: temp_buffer = 2968.000
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:724: kv_aux workspace = 80.460
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:725: model workspace = 28.555
+[15:54:12] /opt/mlc-llm/cpp/serve/config.cc:726: logit processor workspace = 187.077
+Exception in thread Thread-1:
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "tvm/_ffi/_cython/./packed_func.pxi", line 339, in tvm._ffi._cy3.core.PackedFuncBase.__call__
+  File "tvm/_ffi/_cython/./packed_func.pxi", line 270, in tvm._ffi._cy3.core.FuncCall
+  File "tvm/_ffi/_cython/./packed_func.pxi", line 259, in tvm._ffi._cy3.core.FuncCall3
+  File "tvm/_ffi/_cython/./base.pxi", line 185, in tvm._ffi._cy3.core.CHECK_CALL
+  File "/usr/local/lib/python3.10/dist-packages/tvm/_ffi/base.py", line 468, in raise_last_ffi_error
+    raise py_err
+tvm._ffi.base.TVMError: Traceback (most recent call last):
+  [bt] (5) /usr/local/lib/python3.10/dist-packages/tvm/libtvm.so(TVMFuncCall+0x68) [0xffff644eff88]
+  [bt] (4) /usr/local/lib/python3.10/dist-packages/mlc_llm/libmlc_llm_module.so(mlc::llm::serve::ThreadedEngineImpl::RunBackgroundLoop()+0x824) [0xffff3ecf1e44]
+  [bt] (3) /usr/local/lib/python3.10/dist-packages/mlc_llm/libmlc_llm_module.so(mlc::llm::serve::ThreadedEngineImpl::EngineReloadImpl(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)+0x2cc) [0xffff3ecee44c]
+  [bt] (2) /usr/local/lib/python3.10/dist-packages/mlc_llm/libmlc_llm_module.so(+0x30ca4c) [0xffff3ececa4c]
+  [bt] (1) /usr/local/lib/python3.10/dist-packages/tvm/libtvm.so(tvm::runtime::detail::LogFatal::Entry::Finalize()+0x68) [0xffff630cccb8]
+  [bt] (0) /usr/local/lib/python3.10/dist-packages/tvm/libtvm.so(tvm::runtime::Backtrace[abi:cxx11]()+0x30) [0xffff6453b2d0]
+  File "/opt/mlc-llm/cpp/serve/threaded_engine.cc", line 287
+TVMError: Check failed: (output_res.IsOk()) is false: Insufficient GPU memory error: The available single GPU memory is 6476.771 MB, which is less than the sum of model weight size (4085.792 MB) and temporary buffer size (3085.843 MB).
+1. You can set a larger "gpu_memory_utilization" value.
+2. If the model weight size is too large, please enable tensor parallelism by passing `--tensor-parallel-shards $NGPU` to `mlc_llm gen_config` or use quantization.
+3. If the temporary buffer size is too large, please use a smaller `--prefill-chunk-size` in `mlc_llm gen_config`.

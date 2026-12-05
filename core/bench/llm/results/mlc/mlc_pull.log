@@ -1,0 +1,124 @@
+0.20.0-r36.4.0: Pulling from dustynv/mlc
+70499c4173a4: Pulling fs layer
+4be1db8bbbeb: Pulling fs layer
+2a160b6de27f: Pulling fs layer
+f0bb6441068f: Pulling fs layer
+61f387b214b7: Pulling fs layer
+4e5f4758fe92: Pulling fs layer
+53418128c6f5: Pulling fs layer
+eceeed7cecd7: Pulling fs layer
+50c8373ad7de: Pulling fs layer
+28f09927602e: Pulling fs layer
+4898f44022d8: Pulling fs layer
+c1a403428a94: Pulling fs layer
+712caac278da: Pulling fs layer
+cde83744526b: Pulling fs layer
+e7c6b0306d9f: Pulling fs layer
+3a16868ae151: Pulling fs layer
+a9c709c5f911: Pulling fs layer
+a70f77942ea1: Pulling fs layer
+5dc57808b3e1: Pulling fs layer
+92a6d66ebff1: Pulling fs layer
+bc9556c11be9: Pulling fs layer
+f5516d4fd7aa: Pulling fs layer
+1bf4ed7c5b1f: Pulling fs layer
+0312aff381a4: Pulling fs layer
+0f4a8d0d3e28: Pulling fs layer
+2d0a5ef22500: Pulling fs layer
+ec950774147b: Pulling fs layer
+7373d13625fa: Pulling fs layer
+db0b9f89727d: Pulling fs layer
+c82a9bf079d8: Pulling fs layer
+a6ffca798935: Pulling fs layer
+e2c2970193dc: Pulling fs layer
+6d0e22f340b8: Pulling fs layer
+984221cee4d9: Pulling fs layer
+caa9c04315c9: Pulling fs layer
+fba693e9a93b: Pulling fs layer
+829cdad0a15d: Pulling fs layer
+34b157c6dbd8: Pulling fs layer
+b252a8e80cc5: Pulling fs layer
+f7b070b72908: Pulling fs layer
+829cdad0a15d: Download complete
+ec950774147b: Download complete
+db0b9f89727d: Download complete
+61f387b214b7: Download complete
+f5516d4fd7aa: Download complete
+e2c2970193dc: Download complete
+5dc57808b3e1: Download complete
+caa9c04315c9: Download complete
+a6ffca798935: Download complete
+3a16868ae151: Download complete
+2d0a5ef22500: Download complete
+4898f44022d8: Download complete
+f0bb6441068f: Download complete
+50c8373ad7de: Download complete
+c1a403428a94: Download complete
+fba693e9a93b: Download complete
+f7b070b72908: Download complete
+eceeed7cecd7: Download complete
+2a160b6de27f: Download complete
+cde83744526b: Download complete
+e7c6b0306d9f: Download complete
+28f09927602e: Download complete
+0312aff381a4: Download complete
+34b157c6dbd8: Download complete
+a9c709c5f911: Download complete
+6d0e22f340b8: Download complete
+4be1db8bbbeb: Download complete
+4be1db8bbbeb: Pull complete
+7373d13625fa: Download complete
+712caac278da: Download complete
+4e5f4758fe92: Download complete
+a70f77942ea1: Download complete
+984221cee4d9: Download complete
+c82a9bf079d8: Download complete
+1bf4ed7c5b1f: Download complete
+0f4a8d0d3e28: Download complete
+53418128c6f5: Download complete
+53418128c6f5: Pull complete
+e7c6b0306d9f: Pull complete
+28f09927602e: Pull complete
+b252a8e80cc5: Download complete
+70499c4173a4: Download complete
+bc9556c11be9: Download complete
+bc9556c11be9: Pull complete
+984221cee4d9: Pull complete
+1bf4ed7c5b1f: Pull complete
+e2c2970193dc: Pull complete
+c1a403428a94: Pull complete
+caa9c04315c9: Pull complete
+6d0e22f340b8: Pull complete
+50c8373ad7de: Pull complete
+712caac278da: Pull complete
+a70f77942ea1: Pull complete
+3a16868ae151: Pull complete
+4e5f4758fe92: Pull complete
+2d0a5ef22500: Pull complete
+0312aff381a4: Pull complete
+70499c4173a4: Pull complete
+f5516d4fd7aa: Pull complete
+a9c709c5f911: Pull complete
+fba693e9a93b: Pull complete
+34b157c6dbd8: Pull complete
+f7b070b72908: Pull complete
+c82a9bf079d8: Pull complete
+ec950774147b: Pull complete
+eceeed7cecd7: Pull complete
+7373d13625fa: Pull complete
+5dc57808b3e1: Pull complete
+f0bb6441068f: Pull complete
+829cdad0a15d: Pull complete
+0f4a8d0d3e28: Pull complete
+a6ffca798935: Pull complete
+b252a8e80cc5: Pull complete
+db0b9f89727d: Pull complete
+2a160b6de27f: Pull complete
+cde83744526b: Pull complete
+61f387b214b7: Pull complete
+4898f44022d8: Pull complete
+92a6d66ebff1: Download complete
+92a6d66ebff1: Pull complete
+Digest: sha256:f75d1f6189607a378fdff74509bdb21d3f4b6cc70302b06469b9bb9c778f07a4
+Status: Downloaded newer image for docker.m.daocloud.io/dustynv/mlc:0.20.0-r36.4.0
+docker.m.daocloud.io/dustynv/mlc:0.20.0-r36.4.0

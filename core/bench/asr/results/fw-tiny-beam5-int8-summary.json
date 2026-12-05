@@ -1,0 +1,23 @@
+{
+  "model": "~/models/fw-tiny",
+  "beam_size": 5,
+  "compute_type": "int8",
+  "cpu_threads": 4,
+  "utterances": 300,
+  "ref_chars": 4370,
+  "edit_distance": 979,
+  "cer": 0.2240274599542334,
+  "cer_macro": 0.23105305062652973,
+  "audio_minutes": 24.837599999999973,
+  "decode_minutes": 3.502221930027008,
+  "rtf": 0.14100484467207022,
+  "rtf_x_realtime": 7.091954906412352,
+  "empty_hypotheses": 0,
+  "hypotheses_with_traditional_hint": 79,
+  "opencc": true,
+  "model_load_s": 0.3,
+  "wall_minutes": 3.505020725727081,
+  "manifest": "/tmp/aishell_test.csv",
+  "limit": 300,
+  "seed": 20261204
+}

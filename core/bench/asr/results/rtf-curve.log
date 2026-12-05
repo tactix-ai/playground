@@ -1,0 +1,5 @@
+{"target_s": 5.0, "audio_s": 11.6, "decode_s": 5.05, "rtf": 0.437, "realtime_x": 2.29, "clips": 2, "chars": 26}
+{"target_s": 30.0, "audio_s": 34.9, "decode_s": 11.4, "rtf": 0.327, "realtime_x": 3.06, "clips": 5, "chars": 78}
+{"target_s": 60.0, "audio_s": 66.9, "decode_s": 19.21, "rtf": 0.287, "realtime_x": 3.48, "clips": 10, "chars": 158}
+{"target_s": 120.0, "audio_s": 125.1, "decode_s": 33.99, "rtf": 0.272, "realtime_x": 3.68, "clips": 18, "chars": 296}
+saved ~/asr_cer/rtf-curve.json
