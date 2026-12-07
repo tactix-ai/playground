@@ -1,6 +1,7 @@
 # core/bench/llm · LLM 测速与上下文
 
-本机实测，不是引用。完整报告见 **[results-ctx.md](results-ctx.md)**。
+本机实测，不是引用。配套文章：[《拓知实测 #1：官方 21.8，我把条件对齐后只测出 16.2》](https://juejin.cn/post/7715772843460362278)。
+完整报告见 **[results-ctx.md](results-ctx.md)**。
 
 ## 结果一览
 

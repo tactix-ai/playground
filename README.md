@@ -2,6 +2,11 @@
 
 > 边缘 AI 实验场。Jetson Orin Nano Super 8GB 上的模型部署全过程，**所有数字都是本机实测**。
 
+## 配套文章
+
+- [《拓知实测 #1：官方 21.8，我把条件对齐后只测出 16.2》](https://juejin.cn/post/7715772843460362278) —— 本仓库所有 tok/s 的来源
+- [《跑本地 7B 大模型，瓶颈不是 TOPS 而是内存带宽》](https://juejin.cn/post/7714341700122017811) —— 为什么是这台机器
+
 ## 当前进度
 
 - [x] Jetson 初始化：NVMe / WiFi / 摄像头 / 麦克风 / SSH
@@ -69,5 +74,4 @@ modelscope download --model Qwen/Qwen2.5-3B-Instruct-GGUF --local_dir ~/models
 
 ## 相关
 
-- 掘金：拓知AI · [《跑本地 7B 大模型，瓶颈不是 TOPS 而是内存带宽》](https://juejin.cn/post/7714341700122017811)
 - 基准报告：[core/bench/llm/results-ctx.md](core/bench/llm/results-ctx.md) ｜ [core/bench/asr/results-asr.md](core/bench/asr/results-asr.md)
