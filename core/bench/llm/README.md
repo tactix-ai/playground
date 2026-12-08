@@ -3,6 +3,9 @@
 本机实测，不是引用。配套文章：[《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278)。
 完整报告见 **[results-ctx.md](results-ctx.md)**。
 
+编译源码：2026-11-26 的 `master` 快照（39,798,018 字节，sha256 `c9871003a5ac18ffe08b57b53566c642527f8564d1227c342f905ec933248caa`）。
+`master` 会漂移，严格复现请换 release tag 并核对 sha256。
+
 ## 结果一览
 
 ### 生成速度（Q4_K_M，llama.cpp CUDA，`-p 512 -n 128 -r 3 -ngl 99`）
