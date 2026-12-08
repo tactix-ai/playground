@@ -30,7 +30,8 @@ cd llama.cpp
 # ② CMAKE_BUILD_TYPE 必须在 configure 阶段给。
 #    `cmake --build --config Release` 在 Linux Makefile 生成器下是无效的，
 #    会导致编出一个没优化的版本，速度差好几倍。
-# ③ Orin 是 sm_87，不指定会编出用不了的架构。
+# ③ Orin 是 sm_87。不指定时 CMake 按默认列表编 50/61/70/75/80/86/89/90 八个架构，
+#    没有 87 的原生 kernel（sm_86 的 cubin 能在 Orin 上跑，但白等几倍编译时间）。
 # ④ LLAMA_CURL=OFF 免去 libcurl 依赖（bench 用不到在线拉模型）。
 cmake -B build \
   -DCMAKE_BUILD_TYPE=Release \
