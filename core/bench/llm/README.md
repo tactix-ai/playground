@@ -1,6 +1,6 @@
 # core/bench/llm · LLM 测速与上下文
 
-本机实测，不是引用。配套文章：[《拓知实测 #1：官方 21.8，我把条件对齐后只测出 16.2》](https://juejin.cn/post/7715772843460362278)。
+本机实测，不是引用。配套文章：[《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278)。
 完整报告见 **[results-ctx.md](results-ctx.md)**。
 
 ## 结果一览
