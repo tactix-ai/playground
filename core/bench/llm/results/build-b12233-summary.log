@@ -1,0 +1,14 @@
+# b12233 build summary
+# date: 2026年 12月 08日 星期二 21:47:04 CST
+# tarball: 39154253 bytes
+# start: 2026年 12月 08日 星期二 21:02:34 CST
+-- Using CMAKE_CUDA_ARCHITECTURES=87 CMAKE_CUDA_ARCHITECTURES_NATIVE=
+-- ggml version: 0.29.0
+-- Build files have been written to: /home/seeed/tagtest-b12233/llama.cpp/build
+  UI: no assets available - building without an embedded UI.  In a
+[ 90%] Built target llama-bench-impl
+[ 95%] Built target llama-bench
+[ 98%] Built target llama-cli-impl
+[ 99%] Built target llama-cli
+# end: 编译完成
+EXIT=0
