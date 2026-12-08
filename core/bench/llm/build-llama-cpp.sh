@@ -13,7 +13,8 @@ cd ~
 #    实测用的快照：2026-11-26 master，39,798,018 字节，
 #    sha256 c9871003a5ac18ffe08b57b53566c642527f8564d1227c342f905ec933248caa
 #    要固定版本：把 heads/master 换成 tags/<release>，并核对 sha256。
-URL="https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/archive/refs/heads/master.tar.gz"
+REF="${REF:-heads/master}"   # 固定版本：REF=tags/bXXXX
+URL="https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/archive/refs/${REF}.tar.gz"
 TAR=llama.cpp.tar.gz
 
 rm -f "$TAR"
