@@ -5,6 +5,7 @@
 ## 配套文章
 
 - [《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) —— 本仓库所有 tok/s 的来源
+- [《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版｜避开 OOM，验证 GPU 推理》](https://juejin.cn/post/7716844684623282186) —— 可复现的编译步骤与 b12233 的固定 commit
 - [《跑本地 7B 大模型，瓶颈不是 TOPS 而是内存带宽》](https://juejin.cn/post/7714341700122017811) —— 为什么是这台机器
 
 ## 当前进度
