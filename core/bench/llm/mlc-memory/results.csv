@@ -1,0 +1,5 @@
+compile_batch,prefill,local_limit,status,reported_MB,temp_excl_kv_aux_MB,engine_total_MB
+80,2048,4,OOM,3085.843,3005.389,
+1,2048,1,OOM,3078.806,2998.353,
+80,512,4,OK,758.383,758.383,5348.299
+1,512,1,OK,751.347,751.347,5341.262

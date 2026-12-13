@@ -1,0 +1,96 @@
+batch=80 chunk=2048
+2026-12-13T14:32:42+08:00
+nvidia-jetpack	6.2.1+b38
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+               total        used        free      shared  buff/cache   available
+内存：       7619        1977        5181          14         460        5373
+交换：       3809         645        3164
+    "context_window_size": 32768,
+    "prefill_chunk_size": 2048,
+    "max_batch_size": 80
+  "context_window_size": 32768,
+  "prefill_chunk_size": 2048,
+[2026-12-13 06:32:46] INFO auto_config.py:70: Found model configuration: /models/mlc-7b/mlc-chat-config.json
+[2026-12-13 06:32:47] INFO auto_device.py:79: Found device: cuda:0
+[2026-12-13 06:32:47] INFO auto_target.py:78: Found configuration of target device "cuda:0": {"thread_warp_size": runtime.BoxInt(32), "arch": "sm_87", "max_threads_per_block": runtime.BoxInt(1024), "max_num_threads": runtime.BoxInt(1024), "kind": "cuda", "max_shared_memory_per_block": runtime.BoxInt(49152), "tag": "", "keys": ["cuda", "gpu"]}
+[2026-12-13 06:32:47] INFO auto_target.py:110: Found host LLVM triple: aarch64-unknown-linux-gnu
+[2026-12-13 06:32:47] INFO auto_target.py:111: Found host LLVM CPU: generic
+[2026-12-13 06:32:47] INFO auto_target.py:334: Generating code for CUDA architecture: sm_87
+[2026-12-13 06:32:47] INFO auto_target.py:335: To produce multi-arch fatbin, set environment variable MLC_MULTI_ARCH. Example: MLC_MULTI_ARCH=70,72,75,80,86,87,89,90a
+[2026-12-13 06:32:47] INFO auto_config.py:154: Found model type: qwen2. Use `--model-type` to override.
+Compiling with arguments:
+  --config          QWen2Config(hidden_act='silu', hidden_size=3584, intermediate_size=18944, num_attention_heads=28, num_hidden_layers=28, num_key_value_heads=4, rms_norm_eps=1e-06, rope_theta=1000000.0, vocab_size=152064, tie_word_embeddings=False, context_window_size=32768, prefill_chunk_size=2048, tensor_parallel_shards=1, head_dim=128, dtype='float32', max_batch_size=80, kwargs={})
+  --quantization    GroupQuantize(name='q4f16_1', kind='group-quant', group_size=32, quantize_dtype='int4', storage_dtype='uint32', model_dtype='float16', linear_weight_layout='NK', quantize_embedding=True, quantize_final_fc=True, num_elem_per_storage=8, num_storage_per_group=4, max_int_value=7, tensor_parallel_shards=0)
+  --model-type      qwen2
+  --target          {"thread_warp_size": runtime.BoxInt(32), "host": {"mtriple": "aarch64-unknown-linux-gnu", "tag": "", "kind": "llvm", "mcpu": "generic", "keys": ["arm_cpu", "cpu"]}, "arch": "sm_87", "max_threads_per_block": runtime.BoxInt(1024), "libs": ["thrust"], "max_num_threads": runtime.BoxInt(1024), "kind": "cuda", "max_shared_memory_per_block": runtime.BoxInt(49152), "tag": "", "keys": ["cuda", "gpu"]}
+  --opt             flashinfer=1;cublas_gemm=0;faster_transformer=0;cudagraph=1;cutlass=1;ipc_allreduce_strategy=NONE
+  --system-lib-prefix ""
+  --output          /models/mlc-7b-q4f16_1-cuda.so
+  --overrides       context_window_size=None;sliding_window_size=None;prefill_chunk_size=None;attention_sink_size=None;max_batch_size=None;tensor_parallel_shards=None;pipeline_parallel_stages=None;disaggregation=None
+[2026-12-13 06:32:47] INFO compile.py:140: Creating model from: QWen2Config(hidden_act='silu', hidden_size=3584, intermediate_size=18944, num_attention_heads=28, num_hidden_layers=28, num_key_value_heads=4, rms_norm_eps=1e-06, rope_theta=1000000.0, vocab_size=152064, tie_word_embeddings=False, context_window_size=32768, prefill_chunk_size=2048, tensor_parallel_shards=1, head_dim=128, dtype='float32', max_batch_size=80, kwargs={})
+[2026-12-13 06:32:47] INFO compile.py:158: Exporting the model to TVM Unity compiler
+[2026-12-13 06:32:53] INFO compile.py:164: Running optimizations using TVM Unity
+[2026-12-13 06:32:53] INFO compile.py:186: Registering metadata: {'model_type': 'qwen2', 'quantization': 'q4f16_1', 'context_window_size': 32768, 'sliding_window_size': -1, 'attention_sink_size': -1, 'prefill_chunk_size': 2048, 'tensor_parallel_shards': 1, 'pipeline_parallel_stages': 1, 'disaggregation': False, 'kv_state_kind': 'kv_cache', 'max_batch_size': 80}
+[2026-12-13 06:34:02] INFO pipeline.py:56: Running TVM Relax graph-level optimizations
+[2026-12-13 06:34:07] INFO pipeline.py:56: Lowering to TVM TIR kernels
+[2026-12-13 06:34:15] INFO pipeline.py:56: Running TVM TIR-level optimizations
+[2026-12-13 06:34:35] INFO pipeline.py:56: Running TVM Dlight low-level optimizations
+[2026-12-13 06:35:07] INFO pipeline.py:56: Lowering to VM bytecode
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `alloc_embedding_tensor`: 14.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `argsort_probs`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `batch_decode`: 57.97 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `batch_prefill`: 342.95 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `batch_verify`: 1484.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `create_flashinfer_paged_kv_cache`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `create_tir_paged_kv_cache`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `decode`: 0.72 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `embed`: 14.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `multinomial_from_uniform`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `prefill`: 296.59 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `renormalize_by_top_p`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `sample_with_top_p`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `sampler_take_probs`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `sampler_verify_draft_tokens`: 0.00 MB
+[2026-12-13 06:35:10] INFO estimate_memory_usage.py:58: [Memory usage] Function `softmax_with_temperature`: 0.00 MB
+[2026-12-13 06:35:16] INFO pipeline.py:56: Compiling external modules
+[2026-12-13 06:35:16] INFO pipeline.py:56: Compilation complete! Exporting to disk
+[2026-12-13 06:37:08] INFO model_metadata.py:94: Total memory usage without KV cache:: 5569.79 MB (Parameters: 4085.79 MB. Temporary buffer: 1484.00 MB)
+[2026-12-13 06:37:08] INFO model_metadata.py:102: To reduce memory usage, tweak `prefill_chunk_size`, `context_window_size` and `sliding_window_size`
+[2026-12-13 06:37:08] INFO compile.py:208: Generated: /models/mlc-7b-q4f16_1-cuda.so
+2026-12-13T06:37:10+00:00
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:723: temp_buffer = 2968.000
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:724: kv_aux workspace = 80.454
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:725: model workspace = 28.035
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:726: logit processor workspace = 9.354
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:723: temp_buffer = 2968.000
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:724: kv_aux workspace = 80.453
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:725: model workspace = 28.015
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:726: logit processor workspace = 2.338
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:723: temp_buffer = 2968.000
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:724: kv_aux workspace = 80.460
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:725: model workspace = 28.555
+[06:37:13] /opt/mlc-llm/cpp/serve/config.cc:726: logit processor workspace = 187.077
+Exception in thread Thread-1:
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "tvm/_ffi/_cython/./packed_func.pxi", line 339, in tvm._ffi._cy3.core.PackedFuncBase.__call__
+  File "tvm/_ffi/_cython/./packed_func.pxi", line 270, in tvm._ffi._cy3.core.FuncCall
+  File "tvm/_ffi/_cython/./packed_func.pxi", line 259, in tvm._ffi._cy3.core.FuncCall3
+  File "tvm/_ffi/_cython/./base.pxi", line 185, in tvm._ffi._cy3.core.CHECK_CALL
+  File "/usr/local/lib/python3.10/dist-packages/tvm/_ffi/base.py", line 468, in raise_last_ffi_error
+    raise py_err
+tvm._ffi.base.TVMError: Traceback (most recent call last):
+  [bt] (5) /usr/local/lib/python3.10/dist-packages/tvm/libtvm.so(TVMFuncCall+0x68) [0xffff7613ff88]
+  [bt] (4) /usr/local/lib/python3.10/dist-packages/mlc_llm/libmlc_llm_module.so(mlc::llm::serve::ThreadedEngineImpl::RunBackgroundLoop()+0x824) [0xffff50941e44]
+  [bt] (3) /usr/local/lib/python3.10/dist-packages/mlc_llm/libmlc_llm_module.so(mlc::llm::serve::ThreadedEngineImpl::EngineReloadImpl(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)+0x2cc) [0xffff5093e44c]
+  [bt] (2) /usr/local/lib/python3.10/dist-packages/mlc_llm/libmlc_llm_module.so(+0x30ca4c) [0xffff5093ca4c]
+  [bt] (1) /usr/local/lib/python3.10/dist-packages/tvm/libtvm.so(tvm::runtime::detail::LogFatal::Entry::Finalize()+0x68) [0xffff74d1ccb8]
+  [bt] (0) /usr/local/lib/python3.10/dist-packages/tvm/libtvm.so(tvm::runtime::Backtrace[abi:cxx11]()+0x30) [0xffff7618b2d0]
+  File "/opt/mlc-llm/cpp/serve/threaded_engine.cc", line 287
+TVMError: Check failed: (output_res.IsOk()) is false: Insufficient GPU memory error: The available single GPU memory is 6476.771 MB, which is less than the sum of model weight size (4085.792 MB) and temporary buffer size (3085.843 MB).
+1. You can set a larger "gpu_memory_utilization" value.
+2. If the model weight size is too large, please enable tensor parallelism by passing `--tensor-parallel-shards $NGPU` to `mlc_llm gen_config` or use quantization.
+3. If the temporary buffer size is too large, please use a smaller `--prefill-chunk-size` in `mlc_llm gen_config`.
