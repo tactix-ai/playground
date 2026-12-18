@@ -8,6 +8,8 @@
 
 ## MLC-LLM 启动内存实验
 
+[《Jetson 8GB 跑 Qwen2.5-7B：权重才 4 GB，为什么还会 OOM？》](https://juejin.cn/post/7719030909081518106)
+
 [四组配置、原始日志与复现步骤](mlc-memory/) · Jetson Orin Nano Super 8GB，Qwen2.5-7B，比较批大小上限与预填充分块对启动内存的影响。
 
 ## 版本差异（2026-12-08 复跑）
