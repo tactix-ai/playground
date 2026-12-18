@@ -5,7 +5,7 @@
 ## 配套文章
 
 - [《Jetson 8GB 跑 Qwen2.5-7B：权重才 4 GB，为什么还会 OOM？》](https://juejin.cn/post/7719030909081518106) · [四组实验与复现脚本](core/bench/llm/mlc-memory/)
-- [《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) —— 本仓库所有 tok/s 的来源
+- [《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) —— 首轮后端与测速口径对照
 - [《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版｜避开 OOM，验证 GPU 推理》](https://juejin.cn/post/7716844684623282186) —— 可复现的编译步骤与 b12233 的固定 commit
 - [《跑本地 7B 大模型，瓶颈不是 TOPS 而是内存带宽》](https://juejin.cn/post/7714341700122017811) —— 为什么是这台机器
 
@@ -14,7 +14,7 @@
 - [x] Jetson 初始化：NVMe / WiFi / 摄像头 / 麦克风 / SSH
 - [x] llama.cpp CUDA 编译，三模型测速（1.5B 44.39 / 3B 26.87 / 7B 13.67 tok/s，Q4_K_M）
 - [x] MLC-LLM 0.20 跑通：同 7B **15.92 tok/s**，官方 21.8 复现不出来（差 37%）
-- [x] 上下文 2K/4K/8K 实测：8K 深度 tg 只掉 6–8%，预填充掉 17–23%
+- [x] [llama.cpp b12233 上下文复测](core/bench/llm/context-b12233/) · 4K 扩到 8K 时，Qwen2.5-3B 和 7B 的 FP16 KV 缓存分别多占 144 MiB 和 224 MiB
 - [x] faster-whisper small 中文 CER **10.04%**（AISHELL-1 test，1,000 条），单句延迟 3.6 s
 - [x] TensorRT 转 YOLOv11n：**210.6 FPS** @ 640×640 fp16，latency 5.25 ms
 - [x] 功耗与温度：7B 推理平均 15.17 W / 峰值 19.81 W，非功率墙

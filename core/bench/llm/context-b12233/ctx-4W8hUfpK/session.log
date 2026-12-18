@@ -1,0 +1,107 @@
+2026-12-18T20:34:03+08:00
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+NV Power Mode: MAXN_SUPER
+2
+{
+   "cuda" : {
+      "name" : "CUDA SDK",
+      "version" : "12.6.11"
+1728000
+1728000
+1020000000
+1020000000
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7619 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7619 MiB
+version: 0.9.0-dev (build 0, commit unknown)
+built with GNU 11.4.0 for Linux aarch64
+438b561f3ff09a7e5db777ef64da5803127b9df55c37864d2d94499f359f390d  $HOME/tagtest-b12233/llama.cpp/build/bin/llama-bench
+626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d  $HOME/models/qwen2.5-3b-instruct-q4_k_m.gguf
+dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db  $HOME/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf
+539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a  $HOME/models/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf
+3b capacity 2048
+2026-12-18T20:34:41+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1709          79          29        5829        5647
+Swap:           3809           0        3809
+43187
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 0
+llama_kv_cache:      CUDA0 KV buffer size =    72.00 MiB
+3b capacity 4096
+2026-12-18T20:34:47+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2634        2180          29        2804        4722
+Swap:           3809           1        3808
+43968
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 0
+llama_kv_cache:      CUDA0 KV buffer size =   144.00 MiB
+3b capacity 8192
+2026-12-18T20:34:55+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2633        2071          26        2914        4717
+Swap:           3809           6        3803
+44906
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 0
+llama_kv_cache:      CUDA0 KV buffer size =   288.00 MiB
+3b speed
+2026-12-18T20:35:07+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2541        2419          23        2658        4828
+Swap:           3809          79        3730
+46187
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 0
+7b capacity 2048
+2026-12-18T20:36:23+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2456        2446          21        2715        4916
+Swap:           3809         195        3614
+52093
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 0
+llama_kv_cache:      CUDA0 KV buffer size =   112.00 MiB
+7b capacity 4096
+2026-12-18T20:36:35+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2267        4673          15         678        5123
+Swap:           3809         459        3350
+50687
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1
+llama_kv_cache:      CUDA0 KV buffer size =   224.00 MiB
+7b capacity 8192
+2026-12-18T20:36:52+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2268        4812          15         539        5083
+Swap:           3809         459        3350
+50375
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1
+llama_kv_cache:      CUDA0 KV buffer size =   448.00 MiB
+7b speed
+2026-12-18T20:37:20+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2188        5175          13         255        5211
+Swap:           3809         593        3216
+50375
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1
+2026-12-18T20:38:59+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2109        5217          11         293        5284
+Swap:           3809         735        3074
+53718
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 93
+exit=0

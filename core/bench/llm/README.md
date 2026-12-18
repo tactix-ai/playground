@@ -1,9 +1,9 @@
 # core/bench/llm · LLM 测速与上下文
 
 本机实测，不是引用。配套文章：[《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) ｜ 编译指南：[《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版》](https://juejin.cn/post/7716844684623282186)。
-完整报告见 **[results-ctx.md](results-ctx.md)**。
+最新的[上下文复测、脚本与日志](context-b12233/)使用 b12233（2026-12-18）。此前的 [12 月 4 日报告](results-ctx.md)保留供追溯。两次实验的速度数据请分别查看。
 
-编译源码：2026-11-26 的 `master` 快照（39,798,018 字节，sha256 `c9871003a5ac18ffe08b57b53566c642527f8564d1227c342f905ec933248caa`）。
+早期基线的编译源码：2026-11-26 的 `master` 快照（39,798,018 字节，sha256 `c9871003a5ac18ffe08b57b53566c642527f8564d1227c342f905ec933248caa`）。
 `master` 会漂移，严格复现以 sha256 为准——**tag 号大不代表代码新**，见下。
 
 ## MLC-LLM 启动内存实验
