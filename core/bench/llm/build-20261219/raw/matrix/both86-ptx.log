@@ -1,0 +1,4 @@
+2026-12-19T23:28:35+08:00
+/usr/local/cuda/bin/cuobjdump --list-ptx probes/both86
+PTX file    1: both86.1.sm_86.ptx
+exit=0

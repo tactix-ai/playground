@@ -1,0 +1,10 @@
+codeload https://codeload.github.com/ggml-org/llama.cpp/tar.gz/5f490d7bfe78844e6390c869454c149fd7e003a8
+2026-12-19T22:59:15+08:00
+curl: (28) Operation timed out after 160000 milliseconds with 3835525 bytes received
+http=200 bytes=3835525 seconds=160.000166 redirects=0
+curl_exit=28
+6be21efcb187a86206765e56e99bd3bd0715273034d61510fca1f0a1882d7ecc  codeload.tar.gz
+
+gzip: codeload.tar.gz: unexpected end of file
+gzip_failed
+2026-12-19T23:01:55+08:00

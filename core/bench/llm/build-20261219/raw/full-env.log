@@ -1,0 +1,14 @@
+2026-12-20T00:07:01+08:00
+/home/USER/compile-EXAMPLE/article.tar.gz: OK
+5f490d7bfe78844e6390c869454c149fd7e003a8
+2465457fd509247f0a6de4345172063aeed9594d2e214937d6bad997bafce6a6  /home/USER/compile-EXAMPLE/article.tar.gz
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1968        2114           6        3536        5329
+Swap:           3809         788        3021
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+/sys/class/thermal/thermal_zone8/type tj-thermal

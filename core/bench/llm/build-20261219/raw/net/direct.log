@@ -1,0 +1,6 @@
+2026-12-19T22:59:50+08:00
+https://github.com/ggml-org/llama.cpp/archive/5f490d7bfe78844e6390c869454c149fd7e003a8.tar.gz
+curl: (92) HTTP/2 stream 0 was not closed cleanly: CANCEL (err 8)
+http=200 bytes=20936627 seconds=958.061535
+curl_exit=92
+2026-12-19T23:15:49+08:00

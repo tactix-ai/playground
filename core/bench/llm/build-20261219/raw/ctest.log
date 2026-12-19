@@ -1,0 +1,11 @@
+Internal ctest changing into directory: /home/USER/compile-EXAMPLE/main/build
+Test project /home/USER/compile-EXAMPLE/main/build
+    Start 56: test-quantize-fns
+1/1 Test #56: test-quantize-fns ................   Passed    4.11 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Label Time Summary:
+main behavior    =   4.11 sec*proc (1 test)
+
+Total Test time (real) =   4.11 sec

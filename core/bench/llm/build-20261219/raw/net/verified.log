@@ -1,0 +1,27 @@
+2026-12-19T23:05:32+08:00
+archive /home/USER/compile-EXAMPLE/article.tar.gz
+source.tar.gz: OK
+/home/USER/compile-EXAMPLE/checked.EXAMPLE/src
+aarch64
+nvidia-jetpack	6.2.1+b38
+nvidia-l4t-core	36.4.3-20250107174145
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Wed_Aug_14_10:14:07_PDT_2024
+Cuda compilation tools, release 12.6, V12.6.68
+Build cuda_12.6.r12.6/compiler.34714021_0
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2250         934           7        4435        5129
+Swap:           3809         585        3224
+5f490d7bfe78844e6390c869454c149fd7e003a8
+verified

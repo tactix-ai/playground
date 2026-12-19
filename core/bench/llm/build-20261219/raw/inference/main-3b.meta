@@ -1,0 +1,28 @@
+./build/bin/llama-bench -m /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf -p 512 -n 128 -r 3 -ngl 99 -o json
+2026-12-19T23:25:09+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2023        4204           6        1391        5374
+Swap:           3809         687        3122
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/class/devfreq/17000000.gpu/cur_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+/sys/class/thermal/thermal_zone8/temp 51156
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1291
+exit=0
+2026-12-19T23:25:30+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2010        3159           6        2449        5383
+Swap:           3809         687        3122
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/class/devfreq/17000000.gpu/cur_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+/sys/class/thermal/thermal_zone8/temp 52656
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1291

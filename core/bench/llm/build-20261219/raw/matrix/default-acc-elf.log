@@ -1,0 +1,5 @@
+2026-12-19T23:28:33+08:00
+/usr/local/cuda/bin/cuobjdump --list-elf default/ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/acc.cu.o
+ELF file    1: acc.cu.1.sm_86.cubin
+ELF file    2: acc.cu.2.sm_89.cubin
+exit=0

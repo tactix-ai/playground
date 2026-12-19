@@ -1,0 +1,51 @@
+2026-12-20T00:43:42+08:00
+76572f95d0ce2b7603fe77d472d29f7df9f0f9c12ae126d8b167252212e8babe  /home/USER/tagtest-b12233/llama.cpp.tar.gz
+/home/USER/tagtest-b12233/llama.cpp.tar.gz: OK
+5f490d7bfe78844e6390c869454c149fd7e003a8
+39154253
+aarch64
+# R36 (release), REVISION: 4.3
+build-essential	12.9ubuntu3
+cmake	3.22.1-1ubuntu1.22.04.2
+curl	7.81.0-1ubuntu1.21
+git	1:2.34.1-1ubuntu1.15
+libssl-dev:arm64	3.0.2-0ubuntu1.20
+nvidia-jetpack	6.2.1+b38
+nvidia-l4t-core	36.4.3-20250107174145
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Wed_Aug_14_10:14:07_PDT_2024
+Cuda compilation tools, release 12.6, V12.6.68
+Build cuda_12.6.r12.6/compiler.34714021_0
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+curl 7.81.0 (aarch64-unknown-linux-gnu) libcurl/7.81.0 OpenSSL/3.0.2 zlib/1.2.11 brotli/1.0.9 zstd/1.4.8 libidn2/2.3.2 libpsl/0.21.0 (+libidn2/2.3.2) libssh/0.9.6/openssl/zlib nghttp2/1.43.0 librtmp/2.3 OpenLDAP/2.5.18
+Release-Date: 2022-01-05
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM NTLM_WB PSL SPNEGO SSL TLS-SRP UnixSockets zstd
+nvcc_not_on_PATH
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1921        2048           6        3649        5458
+Swap:           3809         997        2812
+Filesystem     1M-blocks   Used Available Use% Mounted on
+/dev/nvme0n1p1    237815 166599     59064  74% /
+Filename				Type		Size		Used		Priority
+/dev/zram0                              partition	650216		169988		5
+/dev/zram1                              partition	650216		169136		5
+/dev/zram2                              partition	650216		170944		5
+/dev/zram3                              partition	650216		171096		5
+/dev/zram4                              partition	650216		169380		5
+/dev/zram5                              partition	650216		170640		5
+0-5
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000

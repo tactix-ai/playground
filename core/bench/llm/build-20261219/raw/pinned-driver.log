@@ -1,0 +1,26 @@
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1910        2181           6        3527        5469
+Swap:           3809         998        2811
+Running as unit: run-u102.service
+cmake version 3.22.1
+memory.max
+5368709120
+memory.swap.max
+1572864000
+memory.events
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+{"command": ["tar", "-xzf", "/home/USER/tagtest-b12233/llama.cpp.tar.gz", "--strip-components=1", "-C", "."], "start": "2026-12-20T00:43:46.390+08:00", "cwd": "pinned", "ready": {}, "stop_reason": "", "end": "2026-12-20T00:43:48.117+08:00", "elapsed_s": 1.7239, "exit": 0}
+{"command": ["cmake", "-S", ".", "-B", "build", "-DCMAKE_BUILD_TYPE=Release", "-DGGML_CUDA=ON", "-DCMAKE_CUDA_ARCHITECTURES=87", "-DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc"], "start": "2026-12-20T00:43:48.175+08:00", "cwd": "pinned", "ready": {}, "stop_reason": "", "end": "2026-12-20T00:43:56.502+08:00", "elapsed_s": 8.3256, "exit": 0}
+{"command": ["cmake", "--build", "build", "-j6", "--target", "llama-cli", "llama-bench"], "start": "2026-12-20T00:43:56.561+08:00", "cwd": "pinned", "ready": {"llama-cli": 1268.252, "llama-bench": 1289.1877}, "stop_reason": "", "end": "2026-12-20T01:05:25.750+08:00", "elapsed_s": 1289.1877, "exit": 0}
+pinned_exit=0
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 21min 42.867s
+CPU time consumed: 1h 56min 2.487s
+2026-12-20T01:05:25+08:00
+exit=0
+collect=0

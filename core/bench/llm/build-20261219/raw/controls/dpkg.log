@@ -1,0 +1,14 @@
+2026-12-20T00:00:20+08:00
+build-essential install ok installed 12.9ubuntu3
+cmake install ok installed 3.22.1-1ubuntu1.22.04.2
+curl install ok installed 7.81.0-1ubuntu1.21
+git install ok installed 1:2.34.1-1ubuntu1.15
+libssl-dev:arm64 install ok installed 3.0.2-0ubuntu1.20
+exit=0
+/usr/bin/cmake
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_ARCHITECTURES:UNINITIALIZED=87
+GGML_CUDA:BOOL=ON

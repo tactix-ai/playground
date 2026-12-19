@@ -1,0 +1,10 @@
+official https://github.com/ggml-org/llama.cpp/archive/5f490d7bfe78844e6390c869454c149fd7e003a8.tar.gz
+2026-12-19T22:53:53+08:00
+curl: (28) Operation timed out after 159410 milliseconds with 3087385 bytes received
+http=200 bytes=3087385 seconds=160.232781 redirects=1
+curl_exit=28
+c0bc3227f25cceeff6a6964305228a2d8936040826295c3929fa09e2b98be2b9  official.tar.gz
+
+gzip: official.tar.gz: unexpected end of file
+gzip_failed
+2026-12-19T22:56:33+08:00

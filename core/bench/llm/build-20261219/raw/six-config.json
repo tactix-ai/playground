@@ -1,0 +1,20 @@
+{
+  "command": [
+    "cmake",
+    "-S",
+    ".",
+    "-B",
+    "build",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DGGML_CUDA=ON",
+    "-DCMAKE_CUDA_ARCHITECTURES=87",
+    "-DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc"
+  ],
+  "start": "2026-12-19T23:37:33.616+08:00",
+  "cwd": "six",
+  "ready": {},
+  "stop_reason": "",
+  "end": "2026-12-19T23:37:41.693+08:00",
+  "elapsed_s": 8.0745,
+  "exit": 0
+}

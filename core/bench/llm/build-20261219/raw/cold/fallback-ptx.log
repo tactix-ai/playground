@@ -1,0 +1,9 @@
+2026-12-20T00:06:52+08:00
+/usr/local/cuda/bin/cuobjdump --list-ptx probes/fallback
+PTX file    1: fallback.1.sm_50.ptx
+PTX file    2: fallback.2.sm_61.ptx
+PTX file    3: fallback.3.sm_70.ptx
+PTX file    4: fallback.4.sm_75.ptx
+PTX file    5: fallback.5.sm_80.ptx
+PTX file    6: fallback.6.sm_90.ptx
+exit=0

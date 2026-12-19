@@ -1,0 +1,9 @@
+2026-12-19T23:28:33+08:00
+/usr/local/cuda/bin/cuobjdump --list-ptx default/ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/acc.cu.o
+PTX file    1: acc.cu.1.sm_50.ptx
+PTX file    2: acc.cu.2.sm_61.ptx
+PTX file    3: acc.cu.3.sm_70.ptx
+PTX file    4: acc.cu.4.sm_75.ptx
+PTX file    5: acc.cu.5.sm_80.ptx
+PTX file    6: acc.cu.6.sm_90.ptx
+exit=0

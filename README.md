@@ -6,13 +6,14 @@
 
 - [《Jetson 8GB 跑 Qwen2.5-7B：权重才 4 GB，为什么还会 OOM？》](https://juejin.cn/post/7719030909081518106) · [四组实验与复现脚本](core/bench/llm/mlc-memory/)
 - [《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) · [12 月 19 日补测、代码与日志](core/bench/llm/speed-20261219/)
-- [《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版｜避开 OOM，验证 GPU 推理》](https://juejin.cn/post/7716844684623282186) —— 可复现的编译步骤与 b12233 的固定 commit
+- [《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版｜避开 OOM，验证 GPU 推理》](https://juejin.cn/post/7716844684623282186) · [b12233 编译补测与复现脚本](core/bench/llm/build-20261219/)
 - [《跑本地 7B 大模型，瓶颈不是 TOPS 而是内存带宽》](https://juejin.cn/post/7714341700122017811) —— 为什么是这台机器
 
 ## 当前进度
 
 - [x] Jetson 初始化：NVMe / WiFi / 摄像头 / 麦克风 / SSH
-- [x] llama.cpp CUDA 编译，三模型测速（1.5B 44.39 / 3B 26.87 / 7B 13.67 tok/s，Q4_K_M）
+- [x] [Jetson 编译 llama.cpp b12233](core/bench/llm/build-20261219/build.csv) · CUDA 12.6、架构 87、Release、`-j4`，从空构建目录编译两个工具用时 28 分 13 秒，全量构建 36 分 21 秒，不含下载、解压和配置
+- [x] 11 月快照的 llama.cpp CUDA 三模型测速（1.5B 44.39 / 3B 26.87 / 7B 13.67 tok/s，Q4_K_M）
 - [x] [Qwen2.5-7B 解码复测](core/bench/llm/speed-20261219/mlc.csv) · MLC 0.20.0，q4f16_1，2,048 上下文，1,024 分块，四条英文续写平均 **16.12 tok/s**
 - [x] [llama.cpp b12233 上下文复测](core/bench/llm/context-b12233/) · 4K 扩到 8K 时，Qwen2.5-3B 和 7B 的 FP16 KV 缓存分别多占 144 MiB 和 224 MiB
 - [x] [llama.cpp b12233 KV 缓存量化](core/bench/llm/kv-b12233/) · Qwen2.5-7B 在 8K 窗口下把 K 和 V 从 FP16 换成 Q8_0，KV 缓冲区从 448 MiB 降至 238 MiB。

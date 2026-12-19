@@ -1,0 +1,6 @@
+binary,cubin,ptx,exit,exit_nojit,exit_forcejit
+both86,1,1,0,0,0
+real86,1,0,1,1,1
+virtual86,0,1,0,0,0
+real87,1,0,0,0,1
+real89,1,0,1,1,1

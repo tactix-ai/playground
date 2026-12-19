@@ -1,0 +1,5 @@
+2026-12-19T23:28:35+08:00
+/usr/local/cuda/bin/cuobjdump --list-elf probes/both86
+ELF file    1: both86.1.sm_86.cubin
+ELF file    2: both86.2.sm_86.cubin
+exit=0

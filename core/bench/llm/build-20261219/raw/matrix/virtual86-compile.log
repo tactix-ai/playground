@@ -1,0 +1,3 @@
+2026-12-19T23:28:37+08:00
+/usr/local/cuda/bin/nvcc -gencode arch=compute_86\,code=compute_86 scripts/probe.cu -o probes/virtual86
+exit=0

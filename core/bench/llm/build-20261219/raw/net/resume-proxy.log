@@ -1,0 +1,12 @@
+resume-proxy https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/archive/5f490d7bfe78844e6390c869454c149fd7e003a8.tar.gz
+2026-12-19T22:57:11+08:00
+start_size=1048576
+curl: (33) HTTP server doesn't seem to support byte ranges. Cannot resume.
+http=200 bytes=0 seconds=2.272033
+curl_exit=33
+1048576
+56680964daba7120f6a9ce1197d0ec0f3a7401fa9dde843d600dfede46f0afa0  resume-proxy.tar.gz
+
+gzip: resume-proxy.tar.gz: unexpected end of file
+gzip_failed
+2026-12-19T22:57:13+08:00

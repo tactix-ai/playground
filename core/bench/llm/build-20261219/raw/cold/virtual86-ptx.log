@@ -1,0 +1,4 @@
+2026-12-20T00:06:51+08:00
+/usr/local/cuda/bin/cuobjdump --list-ptx probes/virtual86
+PTX file    1: virtual86.1.sm_86.ptx
+exit=0

@@ -1,0 +1,18 @@
+2026-12-20T00:00:18+08:00
+apt-get -s --no-upgrade install build-essential cmake curl libssl-dev git
+NOTE: This is only a simulation!
+      apt-get needs root privileges for real execution.
+      Keep also in mind that locking is deactivated,
+      so don't depend on the relevance to the real current situation!
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Skipping build-essential, it is already installed and upgrade is not set.
+Skipping cmake, it is already installed and upgrade is not set.
+cmake set to manually installed.
+Skipping curl, it is already installed and upgrade is not set.
+Skipping git, it is already installed and upgrade is not set.
+Skipping libssl-dev, it is already installed and upgrade is not set.
+libssl-dev set to manually installed.
+0 upgraded, 0 newly installed, 0 to remove and 1070 not upgraded.
+exit=0

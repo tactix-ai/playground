@@ -1,0 +1,19 @@
+{
+  "command": [
+    "cmake",
+    "--build",
+    "build",
+    "-j4"
+  ],
+  "start": "2026-12-20T00:07:13.987+08:00",
+  "cwd": "full",
+  "ready": {
+    "llama-bench": 1829.6582,
+    "llama-server": 1854.7055,
+    "llama-cli": 1866.7234
+  },
+  "stop_reason": "",
+  "end": "2026-12-20T00:43:34.735+08:00",
+  "elapsed_s": 2180.7453,
+  "exit": 0
+}

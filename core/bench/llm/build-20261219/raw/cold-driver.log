@@ -1,0 +1,51 @@
+fallback-compile=0
+virtual80-compile=0
+real87-elf=0
+real87-ptx=0
+real87-run=0
+real87-nojit=0
+real87-forcejit=1
+real86-elf=0
+real86-ptx=0
+real86-run=1
+real86-nojit=1
+real86-forcejit=1
+virtual86-elf=0
+virtual86-ptx=0
+virtual86-run=0
+virtual86-nojit=1
+virtual86-forcejit=0
+both86-elf=0
+both86-ptx=0
+both86-run=0
+both86-nojit=1
+both86-forcejit=0
+virtual80-elf=0
+virtual80-ptx=0
+virtual80-run=0
+virtual80-nojit=1
+virtual80-forcejit=0
+real89-elf=0
+real89-ptx=0
+real89-run=1
+real89-nojit=1
+real89-forcejit=1
+fallback-elf=0
+fallback-ptx=0
+fallback-run=0
+fallback-nojit=1
+fallback-forcejit=0
+native-cli=0
+2026-12-20T00:06:56+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1966        2154           6        3498        5331
+Swap:           3809         788        3021
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1  233G  147G   74G  67% /
+exit=0

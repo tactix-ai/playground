@@ -1,0 +1,126 @@
+2026-12-19T23:23:28+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1259        2224           7        4135        6116
+Swap:           3809         585        3224
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/class/devfreq/17000000.gpu/cur_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+/sys/class/thermal/thermal_zone8/temp 45562
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1254
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_ARCHITECTURES:UNINITIALIZED=87
+CMAKE_CUDA_COMPILER:STRING=/usr/local/cuda/bin/nvcc
+GGML_CCACHE_FOUND:FILEPATH=GGML_CCACHE_FOUND-NOTFOUND
+GGML_CUDA:BOOL=ON
+CMAKE_GENERATOR:INTERNAL=Unix Makefiles
+total 239572
+lrwxrwxrwx 1 USER USER        17 Dec 19 22:55 libggml-base.so -> libggml-base.so.0
+lrwxrwxrwx 1 USER USER        22 Dec 19 22:55 libggml-base.so.0 -> libggml-base.so.0.29.0
+-rwxrwxr-x 1 USER USER    847192 Dec 19 22:55 libggml-base.so.0.29.0
+lrwxrwxrwx 1 USER USER        16 Dec 19 22:56 libggml-cpu.so -> libggml-cpu.so.0
+lrwxrwxrwx 1 USER USER        21 Dec 19 22:56 libggml-cpu.so.0 -> libggml-cpu.so.0.29.0
+-rwxrwxr-x 1 USER USER   1056568 Dec 19 22:56 libggml-cpu.so.0.29.0
+lrwxrwxrwx 1 USER USER        17 Dec 19 23:17 libggml-cuda.so -> libggml-cuda.so.0
+lrwxrwxrwx 1 USER USER        22 Dec 19 23:17 libggml-cuda.so.0 -> libggml-cuda.so.0.29.0
+-rwxrwxr-x 1 USER USER 223797912 Dec 19 23:17 libggml-cuda.so.0.29.0
+lrwxrwxrwx 1 USER USER        12 Dec 19 23:17 libggml.so -> libggml.so.0
+lrwxrwxrwx 1 USER USER        17 Dec 19 23:17 libggml.so.0 -> libggml.so.0.29.0
+-rwxrwxr-x 1 USER USER     44584 Dec 19 23:17 libggml.so.0.29.0
+-rwxrwxr-x 1 USER USER    445552 Dec 19 23:23 libllama-bench-impl.so
+-rwxrwxr-x 1 USER USER    232624 Dec 19 23:23 libllama-cli-impl.so
+lrwxrwxrwx 1 USER USER        20 Dec 19 23:21 libllama-common.so -> libllama-common.so.0
+lrwxrwxrwx 1 USER USER        24 Dec 19 23:21 libllama-common.so.0 -> libllama-common.so.0.9.0
+-rwxrwxr-x 1 USER USER   5976656 Dec 19 23:21 libllama-common.so.0.9.0
+-rwxrwxr-x 1 USER USER   4360184 Dec 19 23:22 libllama-server-impl.so
+lrwxrwxrwx 1 USER USER        13 Dec 19 23:19 libllama.so -> libllama.so.0
+lrwxrwxrwx 1 USER USER        17 Dec 19 23:19 libllama.so.0 -> libllama.so.0.9.0
+-rwxrwxr-x 1 USER USER   5066744 Dec 19 23:19 libllama.so.0.9.0
+lrwxrwxrwx 1 USER USER        12 Dec 19 23:20 libmtmd.so -> libmtmd.so.0
+lrwxrwxrwx 1 USER USER        16 Dec 19 23:20 libmtmd.so.0 -> libmtmd.so.0.9.0
+-rwxrwxr-x 1 USER USER   2112264 Dec 19 23:20 libmtmd.so.0.9.0
+-rwxrwxr-x 1 USER USER     15032 Dec 19 23:23 llama-bench
+-rwxrwxr-x 1 USER USER   1345856 Dec 19 23:23 llama-cli
+7d040febe935d35a097818f7cd8a9e89e4ce48801a87e7c91a0f23268751ceb5  ./build/bin/llama-cli
+9a4621659a003bef77f8c3219a4c558b185baaa03b5854c3d29d58ac4699ba87  ./build/bin/llama-bench
+c64757737f17c05dd547475412b1e4448361a335cecc2f1459be6c5c2b570969  build/bin/libggml-cuda.so
+6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  /home/USER/models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d  /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf
+dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db  /home/USER/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf
+539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a  /home/USER/models/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf
+	linux-vdso.so.1 (0xADDRESS)
+	libllama-cli-impl.so => /home/USER/compile-EXAMPLE/main/build/bin/libllama-cli-impl.so (0xADDRESS)
+	libssl.so.3 => /lib/aarch64-linux-gnu/libssl.so.3 (0xADDRESS)
+	libcrypto.so.3 => /lib/aarch64-linux-gnu/libcrypto.so.3 (0xADDRESS)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0xADDRESS)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0xADDRESS)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0xADDRESS)
+	/lib/ld-linux-aarch64.so.1 (0xADDRESS)
+	libllama-server-impl.so => /home/USER/compile-EXAMPLE/main/build/bin/libllama-server-impl.so (0xADDRESS)
+	libllama-common.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libllama-common.so.0 (0xADDRESS)
+	libllama.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libllama.so.0 (0xADDRESS)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0xADDRESS)
+	libmtmd.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libmtmd.so.0 (0xADDRESS)
+	libggml.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml.so.0 (0xADDRESS)
+	libggml-base.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml-base.so.0 (0xADDRESS)
+	libggml-cpu.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml-cpu.so.0 (0xADDRESS)
+	libggml-cuda.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml-cuda.so.0 (0xADDRESS)
+	libgomp.so.1 => /lib/aarch64-linux-gnu/libgomp.so.1 (0xADDRESS)
+	libcudart.so.12 => /usr/local/cuda/targets/aarch64-linux/lib/libcudart.so.12 (0xADDRESS)
+	libcublas.so.12 => /usr/local/cuda/targets/aarch64-linux/lib/libcublas.so.12 (0xADDRESS)
+	libcuda.so.1 => /usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1 (0xADDRESS)
+	libdl.so.2 => /lib/aarch64-linux-gnu/libdl.so.2 (0xADDRESS)
+	libpthread.so.0 => /lib/aarch64-linux-gnu/libpthread.so.0 (0xADDRESS)
+	librt.so.1 => /lib/aarch64-linux-gnu/librt.so.1 (0xADDRESS)
+	libcublasLt.so.12 => /usr/local/cuda/targets/aarch64-linux/lib/libcublasLt.so.12 (0xADDRESS)
+	libnvrm_gpu.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_gpu.so (0xADDRESS)
+	libnvrm_mem.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_mem.so (0xADDRESS)
+	libnvos.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvos.so (0xADDRESS)
+	libnvsocsys.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvsocsys.so (0xADDRESS)
+	libnvtegrahv.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvtegrahv.so (0xADDRESS)
+	libnvrm_sync.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_sync.so (0xADDRESS)
+	libnvsciipc.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvsciipc.so (0xADDRESS)
+	libnvrm_chip.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_chip.so (0xADDRESS)
+	libnvrm_host1x.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_host1x.so (0xADDRESS)
+	linux-vdso.so.1 (0xADDRESS)
+	libllama-bench-impl.so => /home/USER/compile-EXAMPLE/main/build/bin/libllama-bench-impl.so (0xADDRESS)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0xADDRESS)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0xADDRESS)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0xADDRESS)
+	/lib/ld-linux-aarch64.so.1 (0xADDRESS)
+	libllama-common.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libllama-common.so.0 (0xADDRESS)
+	libllama.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libllama.so.0 (0xADDRESS)
+	libggml.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml.so.0 (0xADDRESS)
+	libggml-base.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml-base.so.0 (0xADDRESS)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0xADDRESS)
+	libssl.so.3 => /lib/aarch64-linux-gnu/libssl.so.3 (0xADDRESS)
+	libcrypto.so.3 => /lib/aarch64-linux-gnu/libcrypto.so.3 (0xADDRESS)
+	libggml-cpu.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml-cpu.so.0 (0xADDRESS)
+	libggml-cuda.so.0 => /home/USER/compile-EXAMPLE/main/build/bin/libggml-cuda.so.0 (0xADDRESS)
+	libgomp.so.1 => /lib/aarch64-linux-gnu/libgomp.so.1 (0xADDRESS)
+	libcudart.so.12 => /usr/local/cuda/targets/aarch64-linux/lib/libcudart.so.12 (0xADDRESS)
+	libcublas.so.12 => /usr/local/cuda/targets/aarch64-linux/lib/libcublas.so.12 (0xADDRESS)
+	libcuda.so.1 => /usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1 (0xADDRESS)
+	libdl.so.2 => /lib/aarch64-linux-gnu/libdl.so.2 (0xADDRESS)
+	libpthread.so.0 => /lib/aarch64-linux-gnu/libpthread.so.0 (0xADDRESS)
+	librt.so.1 => /lib/aarch64-linux-gnu/librt.so.1 (0xADDRESS)
+	libcublasLt.so.12 => /usr/local/cuda/targets/aarch64-linux/lib/libcublasLt.so.12 (0xADDRESS)
+	libnvrm_gpu.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_gpu.so (0xADDRESS)
+	libnvrm_mem.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_mem.so (0xADDRESS)
+	libnvos.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvos.so (0xADDRESS)
+	libnvsocsys.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvsocsys.so (0xADDRESS)
+	libnvtegrahv.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvtegrahv.so (0xADDRESS)
+	libnvrm_sync.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_sync.so (0xADDRESS)
+	libnvsciipc.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvsciipc.so (0xADDRESS)
+	libnvrm_chip.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_chip.so (0xADDRESS)
+	libnvrm_host1x.so => /usr/lib/aarch64-linux-gnu/nvidia/libnvrm_host1x.so (0xADDRESS)
+CUDA_FLAGS = -O3 -DNDEBUG --generate-code=arch=compute_87,code=[compute_87,sm_87] -Xcompiler=-fPIC -use_fast_math -extended-lambda -Xcompiler "-Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -Wno-pedantic" -std=c++17
+ELF file    1: libggml-cuda.1.sm_87.cubin
+ELF file    2: libggml-cuda.2.sm_87.cubin
+ELF lines 147
+PTX file    1: libggml-cuda.1.sm_87.ptx
+PTX file    2: libggml-cuda.2.sm_87.ptx
+PTX lines 147

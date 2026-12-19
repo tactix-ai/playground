@@ -1,0 +1,7 @@
+2026-12-20T00:06:52+08:00
+/usr/local/cuda/bin/cuobjdump --list-elf probes/fallback
+ELF file    1: fallback.1.sm_86.cubin
+ELF file    2: fallback.2.sm_89.cubin
+ELF file    3: fallback.3.sm_86.cubin
+ELF file    4: fallback.4.sm_89.cubin
+exit=0

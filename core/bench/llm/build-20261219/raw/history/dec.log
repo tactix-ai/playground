@@ -1,0 +1,22 @@
+2026-12-19T22:56:49+08:00
+39154253 2026-12-08 21:05:08.411733504 +0800 /home/USER/tagtest-b12233/llama.cpp.tar.gz
+76572f95d0ce2b7603fe77d472d29f7df9f0f9c12ae126d8b167252212e8babe  /home/USER/tagtest-b12233/llama.cpp.tar.gz
+5f490d7bfe78844e6390c869454c149fd7e003a8
+2026-12-08 21:36:32.268260928 +0800 /home/USER/tagtest-b12233/llama.cpp/build/bin/llama-cli
+2026-12-08 21:35:37.370029696 +0800 /home/USER/tagtest-b12233/llama.cpp/build/bin/llama-bench
+2026-12-08 21:41:29.529797990 +0800 /home/USER/tagtest-b12233/build.log
+5ae339f4b71da6811756bcdd9d0a1e9ba357ac2b6529fc8b27f7ee5695cb2b1f  /home/USER/tagtest-b12233/llama.cpp/build/bin/llama-cli
+438b561f3ff09a7e5db777ef64da5803127b9df55c37864d2d94499f359f390d  /home/USER/tagtest-b12233/llama.cpp/build/bin/llama-bench
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_ARCHITECTURES:UNINITIALIZED=87
+GGML_CCACHE_FOUND:FILEPATH=GGML_CCACHE_FOUND-NOTFOUND
+GGML_CUDA:BOOL=ON
+CMAKE_GENERATOR:INTERNAL=Unix Makefiles
+2026年 12月 08日 星期二 21:02:34 CST
+[ 95%] Built target llama-bench
+[ 99%] Built target llama-cli
+EXIT=0
+2026年 12月 08日 星期二 21:41:29 CST
+Targets after llama-cli:
+[100%] Built target llama-app
+[100%] Built target test-chat

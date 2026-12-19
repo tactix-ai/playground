@@ -2,6 +2,14 @@
 
 本机实测，不是引用。配套文章：[《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) ｜ 编译指南：[《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版》](https://juejin.cn/post/7716844684623282186)。
 
+## 2026-12-19 至 20 日编译教程补测
+
+[复现步骤](build-20261219/) · [构建计时与内存](build-20261219/build.csv) · [3B 卸载记录](build-20261219/raw/layers/complete.err) · [架构对照](build-20261219/cold.csv) · [同机三模型测速](build-20261219/bench.csv)
+
+Jetson Orin Nano Super 8GB 上用系统 CMake 3.22.1 和 CUDA 12.6 编译 b12233，Release、架构 87、`-j4`。只编 `llama-cli` 和 `llama-bench` 用时 28 分 13 秒，另一空目录下的全量构建用时 36 分 21 秒。每种各一次，仅计构建。两轮有限额的 `-j6` 均成功。默认 CLI 日志没有显示卸载行，`--log-verbosity 4` 下 Qwen2.5-3B Q4_K_M 显示 37/37。
+
+在本目录运行 `python3 -B build-20261219/verify.py` 可用已有日志复算 6 张表，无需 GPU。需要 Python 3.10 或更高版本和 Bash。
+
 ## 2026-12-19 速度篇补测
 
 [从已有日志复算或在 Jetson 重测](speed-20261219/) · [MLC 逐次结果](speed-20261219/mlc.csv) · [同题 llama.cpp](speed-20261219/compare.csv) · [逐请求能耗](speed-20261219/requests.csv) · [短回复耗时](speed-20261219/short.csv)
@@ -15,7 +23,7 @@ Qwen2.5-7B、MLC 0.20.0、q4f16_1、单路、2,048 上下文。四条短续写�
 [KV 缓存量化复测](kv-b12233/)使用同一版 llama.cpp，分别对照 Qwen2.5-3B 和 7B 的 FP16 与 Q8_0。查看[容量](kv-b12233/memory.csv)、[生成速度](kv-b12233/speed.csv)和[逐题查表结果](kv-b12233/retrieval.csv)。速度降幅以本轮同一模型、同一历史长度的 FP16 均值为基准。
 
 早期基线的编译源码：2026-11-26 的 `master` 快照（39,798,018 字节，sha256 `c9871003a5ac18ffe08b57b53566c642527f8564d1227c342f905ec933248caa`）。
-`master` 会漂移，严格复现以 sha256 为准——**tag 号大不代表代码新**，见下。
+已从原归档确认[11 月提交 0e4e925](https://github.com/ggml-org/llama.cpp/tree/0e4e925e8fa3d784b39f450050511576a0c8869b)，与新下载的提交包[逐项核对过 4,748 个文件和链接](build-20261219/raw/net/trees.log)。压缩文件的 SHA-256 随归档方式变化，请用对应包的校验值。
 
 ## MLC-LLM 启动内存实验
 
@@ -66,7 +74,7 @@ Qwen2.5-7B、MLC 0.20.0、q4f16_1、单路、2,048 上下文。四条短续写�
 
 | 文件 | 作用 |
 |---|---|
-| `build-llama-cpp.sh` | 编译 CUDA 版，注释就是踩坑骨架（6 个坑） |
+| `build-llama-cpp.sh` | 早期构建记录，默认分支会变化。复现编译教程请用 [b12233 脚本与校验值](build-20261219/) |
 | `env-check.sh` | 测速前自检：频率锁定、显存、可用内存、温度 |
 | `bench-llama-cpp-all.sh` | 三模型统一测速 |
 | `bench-ctx.sh` | 上下文 2K/4K/8K 的速度与内存 |

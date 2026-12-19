@@ -1,0 +1,22 @@
+2026-12-19T23:58:52+08:00
+timeout --kill-after=8 15 cmake --build cpu -j4 --target llama-bench
+[  3%] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o
+[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[  3%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[  3%] Building CXX object common/CMakeFiles/llama-common-base.dir/build-info.cpp.o
+[  3%] Linking CXX static library libllama-common-base.a
+[  3%] Built target llama-common-base
+[  3%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[  6%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[  6%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[  6%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[  6%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[  9%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[  9%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+gmake[3]: *** [ggml/src/CMakeFiles/ggml-base.dir/build.make:174: ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o] Terminated
+gmake[3]: *** [vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/build.make:76: vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o] Terminated
+gmake[2]: *** [CMakeFiles/Makefile2:1966: ggml/src/CMakeFiles/ggml-base.dir/all] Terminated
+gmake[2]: *** [CMakeFiles/Makefile2:2099: vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/all] Terminated
+gmake[1]: *** [CMakeFiles/Makefile2:4811: tools/llama-bench/CMakeFiles/llama-bench.dir/rule] Terminated
+gmake: *** [Makefile:1765: llama-bench] Terminated
+exit=124

@@ -1,0 +1,8 @@
+case,curl_exit,HTTP,transfer_bytes,transfer_s
+official,28,200,3087385,160.232781
+proxy,28,200,37243442,160.000183
+codeload,28,200,3835525,160.000166
+resume-official,33,200,0,1.806692
+resume-proxy,33,200,0,2.272033
+article,0,200,39163223,343.503006
+direct,92,200,20936627,958.061535

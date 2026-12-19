@@ -1,0 +1,17 @@
+{
+  "command": [
+    "tar",
+    "-xzf",
+    "/home/USER/tagtest-b12233/llama.cpp.tar.gz",
+    "--strip-components=1",
+    "-C",
+    "."
+  ],
+  "start": "2026-12-20T00:43:46.390+08:00",
+  "cwd": "pinned",
+  "ready": {},
+  "stop_reason": "",
+  "end": "2026-12-20T00:43:48.117+08:00",
+  "elapsed_s": 1.7239,
+  "exit": 0
+}

@@ -1,0 +1,54 @@
+2026-12-20T00:43:34+08:00
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_ARCHITECTURES:UNINITIALIZED=87
+CMAKE_CUDA_COMPILER:STRING=/usr/local/cuda/bin/nvcc
+GGML_CCACHE_FOUND:FILEPATH=GGML_CCACHE_FOUND-NOTFOUND
+GGML_CUDA:BOOL=ON
+CMAKE_GENERATOR:INTERNAL=Unix Makefiles
+2026-12-20 00:38:19.979847278 +0800 build/bin/llama-cli
+2026-12-20 00:37:43.034994223 +0800 build/bin/llama-bench
+6af42fe82f3a993a44fcd31ec79a2841389183b9aef6e331b4e4866b9d132f75  build/bin/llama-cli
+b4ed9c55e53a6f0b4a359a38ce51602cfc7ce9e378e76d67cd998962bdcd0a74  build/bin/llama-bench
+817bbb03c3dbad370114cfd07f2b4e13c693f2ec3a9619f26a4329adf34c6fb7  build/bin/libggml-cuda.so
+Available devices:
+  CUDA0: Orin (7619 MiB, 5360 MiB free)
+0.01.321.363 I load_tensors: offloaded 37/37 layers to GPU
+
+
+Loading model...
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b0-unknown
+model      : /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> 请用一句话介绍 Jetson。
+Jetson是NVIDIA推出的一系列边缘计算平台，专为人工智能和机器学习应用设计的嵌入式计算设备。
+
+[ Prompt: 422.4 t/s | Generation: 23.6 t/s ]
+
+
+Exiting...
+2026-12-20T00:43:41+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1914        2207           6        3497        5465
+Swap:           3809         998        2811

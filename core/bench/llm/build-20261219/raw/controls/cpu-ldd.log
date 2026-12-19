@@ -1,0 +1,18 @@
+2026-12-20T00:06:29+08:00
+ldd cpu/bin/llama-bench
+	linux-vdso.so.1 (0xADDRESS)
+	libllama-bench-impl.so => /home/USER/compile-EXAMPLE/cpu/bin/libllama-bench-impl.so (0xADDRESS)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0xADDRESS)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0xADDRESS)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0xADDRESS)
+	/lib/ld-linux-aarch64.so.1 (0xADDRESS)
+	libllama-common.so.0 => /home/USER/compile-EXAMPLE/cpu/bin/libllama-common.so.0 (0xADDRESS)
+	libllama.so.0 => /home/USER/compile-EXAMPLE/cpu/bin/libllama.so.0 (0xADDRESS)
+	libggml.so.0 => /home/USER/compile-EXAMPLE/cpu/bin/libggml.so.0 (0xADDRESS)
+	libggml-base.so.0 => /home/USER/compile-EXAMPLE/cpu/bin/libggml-base.so.0 (0xADDRESS)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0xADDRESS)
+	libssl.so.3 => /lib/aarch64-linux-gnu/libssl.so.3 (0xADDRESS)
+	libcrypto.so.3 => /lib/aarch64-linux-gnu/libcrypto.so.3 (0xADDRESS)
+	libggml-cpu.so.0 => /home/USER/compile-EXAMPLE/cpu/bin/libggml-cpu.so.0 (0xADDRESS)
+	libgomp.so.1 => /lib/aarch64-linux-gnu/libgomp.so.1 (0xADDRESS)
+exit=0

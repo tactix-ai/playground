@@ -1,0 +1,4 @@
+2026-12-20T00:06:50+08:00
+/usr/local/cuda/bin/cuobjdump --list-ptx probes/real87
+cuobjdump info    : No PTX file found to extract from '/home/USER/compile-EXAMPLE/probes/real87'. You may try with -all option.
+exit=0

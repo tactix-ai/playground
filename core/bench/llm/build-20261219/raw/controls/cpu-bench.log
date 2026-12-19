@@ -1,0 +1,8 @@
+2026-12-20T00:06:29+08:00
+cpu/bin/llama-bench -m /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf -ngl 99 -p 0 -n 32 -r 3
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen2 3B Q4_K - Medium         |   1.95 GiB |     3.40 B | CPU        |       6 |            tg32 |         13.04 ± 0.09 |
+
+build: unknown (0)
+exit=0

@@ -1,0 +1,57 @@
+2026-12-19T23:58:37+08:00
+env CUDA_VISIBLE_DEVICES=-1 ./main/build/bin/llama-cli -m /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf -ngl 99 -c 2048 -n 16 --single-turn -p $'\350\257\267\347\224\250\344\270\200\345\217\245\350\257\235\344\273\213\347\273\215 Jetson\343\200\202' --log-verbosity 3
+0.00.008.823 E ggml_cuda_init: failed to initialize CUDA: no CUDA-capable device is detected
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+
+
+Loading model... 0.00.012.250 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.012.546 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.014.605 I srv    load_model: loading model '/home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf'
+0.00.612.396 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.05.911.142 I cmn          init: llama threadpool init, n_threads = 6
+0.06.183.430 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.06.192.217 I srv  server_run_i: model loaded
+0.06.192.229 I srv  server_on_li: listening on http://127.0.0.1:58277
+0.06.231.797 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.06.231.897 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b0-unknown
+model      : /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> 请用一句话介绍 Jetson。
+Jetson是NVIDIA推出的一系列嵌入式计算平台，专0.08.251.276 I slot print_timing: id  0 | task 0 | prompt eval time =     859.43 ms /    36 tokens (   23.87 ms per token,    41.89 tokens per second)
+0.08.251.284 I slot print_timing: id  0 | task 0 |        eval time =    1159.86 ms /    16 tokens (   77.32 ms per token,    12.93 tokens per second)
+0.08.251.285 I slot print_timing: id  0 | task 0 |       total time =    2019.29 ms /    52 tokens
+0.08.251.295 I slot print_timing: id  0 | task 0 |    graphs reused =         15
+0.08.251.296 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.08.251.348 I slot      release: id  0 | task 0 | stop processing: n_tokens = 51, truncated = 0
+为
+0.08.251.977 I srv    operator(): operator(): cleaning up before exit...
+
+[ Prompt: 41.9 t/s | Generation: 12.9 t/s ]
+
+
+Exiting...
+exit=0

@@ -1,0 +1,4 @@
+2026-12-20T00:06:51+08:00
+/usr/local/cuda/bin/cuobjdump --list-elf probes/virtual86
+cuobjdump info    : No ELF file found to extract from '/home/USER/compile-EXAMPLE/probes/virtual86'. You may try with -all option.
+exit=0

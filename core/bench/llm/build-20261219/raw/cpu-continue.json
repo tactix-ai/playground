@@ -1,0 +1,17 @@
+{
+  "command": [
+    "cmake",
+    "--build",
+    "cpu",
+    "-j2",
+    "--target",
+    "llama-bench"
+  ],
+  "start": "2026-12-19T23:59:07.243+08:00",
+  "cwd": "compile-EXAMPLE",
+  "ready": {},
+  "stop_reason": "",
+  "end": "2026-12-20T00:06:29.065+08:00",
+  "elapsed_s": 441.8204,
+  "exit": 0
+}

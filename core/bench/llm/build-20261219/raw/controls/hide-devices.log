@@ -1,0 +1,6 @@
+2026-12-19T23:58:37+08:00
+env CUDA_VISIBLE_DEVICES=-1 ./main/build/bin/llama-cli --list-devices
+0.00.010.646 E ggml_cuda_init: failed to initialize CUDA: no CUDA-capable device is detected
+Available devices:
+  (none)
+exit=0

@@ -1,0 +1,39 @@
+2026-12-20T01:05:25+08:00
+NAME="Ubuntu"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+5.15.148-tegra
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+cmake version 4.2.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+MemTotal:        7802604 kB
+SwapTotal:       3901296 kB
+tj-thermal
+NV Power Mode: MAXN_SUPER
+2
+7c8499fa7c3c2e822a4c36296feb22c897464782b2efcbb4f2f0ce9bb6f06847  main/build/CMakeCache.txt
+bff9d10457e1ecff45581d4bee9d9461fe318f6909928d4b7a26ba429e17e67f  six/build/CMakeCache.txt
+0ccb379a92e14b5675bf736d48293dcd222466fc3b20b21c37984675e5e42a77  full/build/CMakeCache.txt
+ae406b1ea47bdf5ada44c3c24ebfb398c7adeb4643346c8ebdca697289d6bab8  pinned/build/CMakeCache.txt
+17baa1f1b13ad1a32ef8009a7ce0ed1a2d8b1039010c679f5b40953bbc094c0a  default/CMakeCache.txt
+42cf97597090136e055628f18478a7978b7185aec34f525ba78d557847d41d80  native/CMakeCache.txt
+bd592028dbe5b8512581912623463baeabdfb9eddf513e01f551e2681bc40507  debug/CMakeCache.txt
+8be606e2e23f3b1259596e7af81a8386ebf65909d86ebabd475cf87b1a68c958  no-ui/CMakeCache.txt
+4b11c42b74a56739addbbeb6e158877edb8d3408277ee69a89eec9b504031e58  cpu/CMakeCache.txt
+prefix_match resume-official.tar.gz
+prefix_match resume-proxy.tar.gz
+9a4621659a003bef77f8c3219a4c558b185baaa03b5854c3d29d58ac4699ba87  main/build/bin/llama-bench
+7d040febe935d35a097818f7cd8a9e89e4ce48801a87e7c91a0f23268751ceb5  main/build/bin/llama-cli
+c64757737f17c05dd547475412b1e4448361a335cecc2f1459be6c5c2b570969  main/build/bin/libggml-cuda.so
+6947e65fc8c27d334378fadc4668f7a827681d37ba132c1b0186474db72b3067  six/build/bin/llama-bench
+4387d0b15646763bed6cc95dec6c7b6a4f7f678944b2e2ee326e08bde25c9ce2  six/build/bin/llama-cli
+a52136f9fc173af57cb1273e23b8adbbda5e709fa18c45ee6b5244d9e3f5f199  six/build/bin/libggml-cuda.so
+b4ed9c55e53a6f0b4a359a38ce51602cfc7ce9e378e76d67cd998962bdcd0a74  full/build/bin/llama-bench
+6af42fe82f3a993a44fcd31ec79a2841389183b9aef6e331b4e4866b9d132f75  full/build/bin/llama-cli
+817bbb03c3dbad370114cfd07f2b4e13c693f2ec3a9619f26a4329adf34c6fb7  full/build/bin/libggml-cuda.so
+aa85eead96cc9a48b759ace93679c4d163cd2cb7a98e2ab9ac5c6b952ce327da  pinned/build/bin/llama-bench
+97e687e5e4205d85309579a1039210b140ce124eb0af4137b757005efc167acf  pinned/build/bin/llama-cli
+aaba904e594bd73d7665f928074341e894d998b1528ea1e338d5c6258a4b1dbb  pinned/build/bin/libggml-cuda.so
+2026-12-20T01:05:31+08:00

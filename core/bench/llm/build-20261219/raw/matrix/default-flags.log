@@ -1,0 +1,6 @@
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_COMPILER:STRING=/usr/local/cuda/bin/nvcc
+GGML_CUDA:BOOL=ON
+CMAKE_GENERATOR:INTERNAL=Unix Makefiles
+CUDA_FLAGS = -O3 -DNDEBUG --generate-code=arch=compute_50,code=[compute_50] --generate-code=arch=compute_61,code=[compute_61] --generate-code=arch=compute_70,code=[compute_70] --generate-code=arch=compute_75,code=[compute_75] --generate-code=arch=compute_80,code=[compute_80] --generate-code=arch=compute_86,code=[sm_86] --generate-code=arch=compute_89,code=[sm_89] --generate-code=arch=compute_90,code=[compute_90] -Xcompiler=-fPIC -use_fast_math -extended-lambda -Xcompiler "-Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -Wno-pedantic" -std=c++17
+CXX_FLAGS = -O3 -DNDEBUG -fPIC -fvisibility=hidden -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -fopenmp -std=gnu++17

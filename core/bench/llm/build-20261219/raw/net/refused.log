@@ -1,0 +1,4 @@
+archive /home/USER/compile-EXAMPLE/resume-official.tar.gz
+source.tar.gz: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+partial_exit=1

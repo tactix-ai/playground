@@ -1,0 +1,5 @@
+2026-12-20T00:06:52+08:00
+env CUDA_CACHE_DISABLE=1 CUDA_FORCE_PTX_JIT=1 CUDA_FORCE_JIT=1 probes/virtual80
+GPU=Orin cc=8.7
+answer=42
+exit=0

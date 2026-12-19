@@ -1,0 +1,28 @@
+./build/bin/llama-cli --list-devices
+2026-12-19T23:24:13+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1176         338           7        6103        6202
+Swap:           3809         591        3218
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/class/devfreq/17000000.gpu/cur_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+/sys/class/thermal/thermal_zone8/temp 44937
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1254
+exit=0
+2026-12-19T23:24:13+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1232         217           7        6170        6146
+Swap:           3809         592        3217
+/sys/class/devfreq/17000000.gpu/min_freq 1020000000
+/sys/class/devfreq/17000000.gpu/max_freq 1020000000
+/sys/class/devfreq/17000000.gpu/cur_freq 1020000000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 1728000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1728000
+/sys/class/thermal/thermal_zone8/temp 44875
+/sys/class/hwmon/hwmon3/oc3_event_cnt 1254

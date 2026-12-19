@@ -1,0 +1,10 @@
+proxy https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/archive/5f490d7bfe78844e6390c869454c149fd7e003a8.tar.gz
+2026-12-19T22:56:33+08:00
+curl: (28) Operation timed out after 160000 milliseconds with 37243442 bytes received
+http=200 bytes=37243442 seconds=160.000183 redirects=0
+curl_exit=28
+b909dece5b7ce95568f155431a68c95471735108c092cbbc2c8c527c7d5d4de6  proxy.tar.gz
+
+gzip: proxy.tar.gz: unexpected end of file
+gzip_failed
+2026-12-19T22:59:15+08:00

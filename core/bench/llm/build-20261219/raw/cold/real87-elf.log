@@ -1,0 +1,5 @@
+2026-12-20T00:06:50+08:00
+/usr/local/cuda/bin/cuobjdump --list-elf probes/real87
+ELF file    1: real87.1.sm_87.cubin
+ELF file    2: real87.2.sm_87.cubin
+exit=0

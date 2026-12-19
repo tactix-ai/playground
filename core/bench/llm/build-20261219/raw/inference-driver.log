@@ -1,0 +1,13 @@
+devices=0
+clihelp=0
+published=0
+verbose=0
+no-layers=0
+original-bench=0
+missing-part=1
+main-3b=0
+nov-3b=0
+main-7b=0
+nov-7b=0
+main-1.5b=0
+nov-1.5b=0

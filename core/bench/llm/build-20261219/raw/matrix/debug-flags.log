@@ -1,0 +1,4 @@
+CMAKE_BUILD_TYPE:STRING=Debug
+GGML_CUDA:BOOL=OFF
+CMAKE_GENERATOR:INTERNAL=Unix Makefiles
+CXX_FLAGS = -g -fPIC -fvisibility=hidden -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -fopenmp -std=gnu++17

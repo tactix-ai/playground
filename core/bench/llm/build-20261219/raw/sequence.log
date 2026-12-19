@@ -1,0 +1,10 @@
+2026-12-19T23:23:28+08:00 start inference
+2026-12-19T23:27:31+08:00 end inference rc=0
+2026-12-19T23:27:31+08:00 start matrix
+2026-12-19T23:28:43+08:00 end matrix rc=0
+2026-12-19T23:28:43+08:00 start all
+{"command": ["cmake", "--build", "build", "-j4"], "start": "2026-12-19T23:28:43.686+08:00", "cwd": "main", "ready": {"llama-cli": 0.0006, "llama-bench": 0.0006, "llama-server": 165.2344}, "stop_reason": "", "end": "2026-12-19T23:37:24.341+08:00", "elapsed_s": 520.6527, "exit": 0}
+2026-12-19T23:37:24+08:00 end all rc=0
+2026-12-19T23:37:28+08:00 start parallel
+2026-12-19T23:58:32+08:00 end parallel rc=0
+2026-12-19T23:58:33+08:00 done

@@ -1,0 +1,8 @@
+binary,cubin,ptx,run,nojit,forcejit
+real87,87,-,ok,ok,209
+real86,86,-,209,209,209
+virtual86,-,86,ok,223,ok
+both86,86,86,ok,223,ok
+real89,89,-,209,209,209
+virtual80,-,80,ok,223,ok
+fallback,86 89,50 61 70 75 80 90,ok,223,ok

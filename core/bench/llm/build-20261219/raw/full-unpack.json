@@ -1,0 +1,17 @@
+{
+  "command": [
+    "tar",
+    "-xzf",
+    "/home/USER/compile-EXAMPLE/article.tar.gz",
+    "--strip-components=1",
+    "-C",
+    "."
+  ],
+  "start": "2026-12-20T00:07:04.832+08:00",
+  "cwd": "full",
+  "ready": {},
+  "stop_reason": "",
+  "end": "2026-12-20T00:07:06.300+08:00",
+  "elapsed_s": 1.4666,
+  "exit": 0
+}

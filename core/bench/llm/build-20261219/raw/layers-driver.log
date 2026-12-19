@@ -1,0 +1,12 @@
+level4 exit=0
+0.01.162.660 I load_tensors: offloaded 37/37 layers to GPU
+level5 exit=0
+0.00.434.823 I load_tensors: offloaded 37/37 layers to GPU
+0.01.194.795 I load_tensors: offloaded 37/37 layers to GPU
+zero exit=0
+0.01.151.914 I load_tensors: offloaded 0/37 layers to GPU
+none exit=0
+0.00.988.937 I load_tensors: offloaded 0/37 layers to GPU
+complete exit=0
+0.01.349.340 I load_tensors: offloaded 37/37 layers to GPU
+hidden exit=0
