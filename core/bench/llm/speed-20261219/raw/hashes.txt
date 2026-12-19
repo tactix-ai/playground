@@ -1,0 +1,12 @@
+dac7440b7287e9c2cace9cf99b9e5d5a2cbcc5b654e92d6223c9cc7f68260d28  /home/USER/tagtest-b12233/llama.cpp/build/bin/llama-server
+438b561f3ff09a7e5db777ef64da5803127b9df55c37864d2d94499f359f390d  /home/USER/tagtest-b12233/llama.cpp/build/bin/llama-bench
+46b31f6c81c69e971b5763d4f3b6c11f52afd4997b2ca58a873faa73262f8b80  /home/USER/llama.cpp/build/bin/llama-server
+12d83fc6ae525533cbe46e8b376a836a2d91f87ca1bae22ffa2aa86583b30c09  /home/USER/llama.cpp/build/bin/llama-bench
+6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  /home/USER/models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d  /home/USER/models/qwen2.5-3b-instruct-q4_k_m.gguf
+dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db  /home/USER/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf
+539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a  /home/USER/models/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf
+797815ab47a609946e8bf93e0dcc6443f82818e5d40275f22c3bdd0afe2a3365  /home/USER/models/mlc-7b-o3.so
+fff14c0a7ca9bcb331ef1ef9026fecb7506fe0e0ab5b60e7dde1717fcdd3280d  /home/USER/models/mlc-7b-q4f16_1-cuda.so
+722dea623f4422ec397850cd9392b2dd53d47675892f8d889079bade3cefc52f  /home/USER/models/mlc-7b-repro.so
+574147b6f1d319c6b9c151e33d01045d030bf868e0727d225bc0d07182af911f  /home/USER/models/prompts/completion_16.json

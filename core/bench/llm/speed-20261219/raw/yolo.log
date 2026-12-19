@@ -1,0 +1,120 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=/home/USER/yolo/yolo11n.onnx --fp16 --duration=10 --warmUp=1000
+[12/19/2026-21:42:22] [I] === Model Options ===
+[12/19/2026-21:42:22] [I] Format: ONNX
+[12/19/2026-21:42:22] [I] Model: /home/USER/yolo/yolo11n.onnx
+[12/19/2026-21:42:22] [I] Output:
+[12/19/2026-21:42:22] [I] === Build Options ===
+[12/19/2026-21:42:22] [I] Memory Pools: workspace: default, dlaSRAM: default, dlaLocalDRAM: default, dlaGlobalDRAM: default, tacticSharedMem: default
+[12/19/2026-21:42:22] [I] avgTiming: 8
+[12/19/2026-21:42:22] [I] Precision: FP32+FP16
+[12/19/2026-21:42:22] [I] LayerPrecisions:
+[12/19/2026-21:42:22] [I] Layer Device Types:
+[12/19/2026-21:42:22] [I] Calibration:
+[12/19/2026-21:42:22] [I] Refit: Disabled
+[12/19/2026-21:42:22] [I] Strip weights: Disabled
+[12/19/2026-21:42:22] [I] Version Compatible: Disabled
+[12/19/2026-21:42:22] [I] ONNX Plugin InstanceNorm: Disabled
+[12/19/2026-21:42:22] [I] TensorRT runtime: full
+[12/19/2026-21:42:22] [I] Lean DLL Path:
+[12/19/2026-21:42:22] [I] Tempfile Controls: { in_memory: allow, temporary: allow }
+[12/19/2026-21:42:22] [I] Exclude Lean Runtime: Disabled
+[12/19/2026-21:42:22] [I] Sparsity: Disabled
+[12/19/2026-21:42:22] [I] Safe mode: Disabled
+[12/19/2026-21:42:22] [I] Build DLA standalone loadable: Disabled
+[12/19/2026-21:42:22] [I] Allow GPU fallback for DLA: Disabled
+[12/19/2026-21:42:22] [I] DirectIO mode: Disabled
+[12/19/2026-21:42:22] [I] Restricted mode: Disabled
+[12/19/2026-21:42:22] [I] Skip inference: Disabled
+[12/19/2026-21:42:22] [I] Save engine:
+[12/19/2026-21:42:22] [I] Load engine:
+[12/19/2026-21:42:22] [I] Profiling verbosity: 0
+[12/19/2026-21:42:22] [I] Tactic sources: Using default tactic sources
+[12/19/2026-21:42:22] [I] timingCacheMode: local
+[12/19/2026-21:42:22] [I] timingCacheFile:
+[12/19/2026-21:42:22] [I] Enable Compilation Cache: Enabled
+[12/19/2026-21:42:22] [I] errorOnTimingCacheMiss: Disabled
+[12/19/2026-21:42:22] [I] Preview Features: Use default preview flags.
+[12/19/2026-21:42:22] [I] MaxAuxStreams: -1
+[12/19/2026-21:42:22] [I] BuilderOptimizationLevel: -1
+[12/19/2026-21:42:22] [I] Calibration Profile Index: 0
+[12/19/2026-21:42:22] [I] Weight Streaming: Disabled
+[12/19/2026-21:42:22] [I] Runtime Platform: Same As Build
+[12/19/2026-21:42:22] [I] Debug Tensors:
+[12/19/2026-21:42:22] [I] Input(s)s format: fp32:CHW
+[12/19/2026-21:42:22] [I] Output(s)s format: fp32:CHW
+[12/19/2026-21:42:22] [I] Input build shapes: model
+[12/19/2026-21:42:22] [I] Input calibration shapes: model
+[12/19/2026-21:42:22] [I] === System Options ===
+[12/19/2026-21:42:22] [I] Device: 0
+[12/19/2026-21:42:22] [I] DLACore:
+[12/19/2026-21:42:22] [I] Plugins:
+[12/19/2026-21:42:22] [I] setPluginsToSerialize:
+[12/19/2026-21:42:22] [I] dynamicPlugins:
+[12/19/2026-21:42:22] [I] ignoreParsedPluginLibs: 0
+[12/19/2026-21:42:22] [I]
+[12/19/2026-21:42:22] [I] === Inference Options ===
+[12/19/2026-21:42:22] [I] Batch: Explicit
+[12/19/2026-21:42:22] [I] Input inference shapes: model
+[12/19/2026-21:42:22] [I] Iterations: 10
+[12/19/2026-21:42:22] [I] Duration: 10s (+ 1000ms warm up)
+[12/19/2026-21:42:22] [I] Sleep time: 0ms
+[12/19/2026-21:42:22] [I] Idle time: 0ms
+[12/19/2026-21:42:22] [I] Inference Streams: 1
+[12/19/2026-21:42:22] [I] ExposeDMA: Disabled
+[12/19/2026-21:42:22] [I] Data transfers: Enabled
+[12/19/2026-21:42:22] [I] Spin-wait: Disabled
+[12/19/2026-21:42:22] [I] Multithreading: Disabled
+[12/19/2026-21:42:22] [I] CUDA Graph: Disabled
+[12/19/2026-21:42:22] [I] Separate profiling: Disabled
+[12/19/2026-21:42:22] [I] Time Deserialize: Disabled
+[12/19/2026-21:42:22] [I] Time Refit: Disabled
+[12/19/2026-21:42:22] [I] NVTX verbosity: 0
+[12/19/2026-21:42:22] [I] Persistent Cache Ratio: 0
+[12/19/2026-21:42:22] [I] Optimization Profile Index: 0
+[12/19/2026-21:42:22] [I] Weight Streaming Budget: 100.000000%
+[12/19/2026-21:42:22] [I] Inputs:
+[12/19/2026-21:42:22] [I] Debug Tensor Save Destinations:
+[12/19/2026-21:42:22] [I] === Reporting Options ===
+[12/19/2026-21:42:22] [I] Verbose: Disabled
+[12/19/2026-21:42:22] [I] Averages: 10 inferences
+[12/19/2026-21:42:22] [I] Percentiles: 90,95,99
+[12/19/2026-21:42:22] [I] Dump refittable layers:Disabled
+[12/19/2026-21:42:22] [I] Dump output: Disabled
+[12/19/2026-21:42:22] [I] Profile: Disabled
+[12/19/2026-21:42:22] [I] Export timing to JSON file:
+[12/19/2026-21:42:22] [I] Export output to JSON file:
+[12/19/2026-21:42:22] [I] Export profile to JSON file:
+[12/19/2026-21:42:22] [I]
+[12/19/2026-21:42:22] [I] === Device Information ===
+[12/19/2026-21:42:22] [I] Available Devices:
+[12/19/2026-21:42:22] [I]   Device 0: "Orin" UUID: GPU-f75fe1e3-6e1a-5adc-959f-2fe077374228
+[12/19/2026-21:42:22] [I] Selected Device: Orin
+[12/19/2026-21:42:22] [I] Selected Device ID: 0
+[12/19/2026-21:42:22] [I] Selected Device UUID: GPU-f75fe1e3-6e1a-5adc-959f-2fe077374228
+[12/19/2026-21:42:22] [I] Compute Capability: 8.7
+[12/19/2026-21:42:22] [I] SMs: 8
+[12/19/2026-21:42:22] [I] Device Global Memory: 7619 MiB
+[12/19/2026-21:42:22] [I] Shared Memory per SM: 164 KiB
+[12/19/2026-21:42:22] [I] Memory Bus Width: 128 bits (ECC disabled)
+[12/19/2026-21:42:22] [I] Application Compute Clock Rate: 1.02 GHz
+[12/19/2026-21:42:22] [I] Application Memory Clock Rate: 1.02 GHz
+[12/19/2026-21:42:22] [I]
+[12/19/2026-21:42:22] [I] Note: The application clock rates do not reflect the actual clock rates that the GPU is currently running at.
+[12/19/2026-21:42:22] [I]
+[12/19/2026-21:42:22] [I] TensorRT version: 10.3.0
+[12/19/2026-21:42:22] [I] Loading standard plugins
+[12/19/2026-21:42:23] [I] [TRT] [MemUsageChange] Init CUDA: CPU +2, GPU +0, now: CPU 31, GPU 2322 (MiB)
+[12/19/2026-21:42:25] [I] [TRT] [MemUsageChange] Init builder kernel library: CPU +928, GPU +718, now: CPU 1002, GPU 3085 (MiB)
+[12/19/2026-21:42:25] [I] Start parsing network model.
+[12/19/2026-21:42:25] [I] [TRT] ----------------------------------------------------------------
+[12/19/2026-21:42:25] [I] [TRT] Input filename:   /home/USER/yolo/yolo11n.onnx
+[12/19/2026-21:42:25] [I] [TRT] ONNX IR version:  0.0.7
+[12/19/2026-21:42:25] [I] [TRT] Opset version:    12
+[12/19/2026-21:42:25] [I] [TRT] Producer name:    pytorch
+[12/19/2026-21:42:25] [I] [TRT] Producer version: 2.9.1
+[12/19/2026-21:42:25] [I] [TRT] Domain:
+[12/19/2026-21:42:25] [I] [TRT] Model version:    0
+[12/19/2026-21:42:25] [I] [TRT] Doc string:
+[12/19/2026-21:42:25] [I] [TRT] ----------------------------------------------------------------
+[12/19/2026-21:42:25] [I] Finished parsing network model. Parse time: 0.0488199
+[12/19/2026-21:42:25] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.

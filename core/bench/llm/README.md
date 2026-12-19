@@ -1,7 +1,16 @@
 # core/bench/llm · LLM 测速与上下文
 
 本机实测，不是引用。配套文章：[《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) ｜ 编译指南：[《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版》](https://juejin.cn/post/7716844684623282186)。
-最新的[上下文复测、脚本与日志](context-b12233/)使用 b12233（2026-12-18）。此前的 [12 月 4 日报告](results-ctx.md)保留供追溯。两次实验的速度数据请分别查看。
+
+## 2026-12-19 速度篇补测
+
+[从已有日志复算或在 Jetson 重测](speed-20261219/) · [MLC 逐次结果](speed-20261219/mlc.csv) · [同题 llama.cpp](speed-20261219/compare.csv) · [逐请求能耗](speed-20261219/requests.csv) · [短回复耗时](speed-20261219/short.csv)
+
+Qwen2.5-7B、MLC 0.20.0、q4f16_1、单路、2,048 上下文。四条短续写各输出 128 个 token，预填充分块从 256 调至 1,024 时，解码均值由 16.13 变为 16.12 tok/s。切换功耗模式的实验单列，按请求起止时间对 VDD_IN 积分。
+
+## 上下文与 KV 缓存
+
+[上下文复测、脚本与日志](context-b12233/)使用 b12233（2026-12-18）。此前的 [12 月 4 日报告](results-ctx.md)保留供追溯。两次实验的速度数据请分别查看。
 
 [KV 缓存量化复测](kv-b12233/)使用同一版 llama.cpp，分别对照 Qwen2.5-3B 和 7B 的 FP16 与 Q8_0。查看[容量](kv-b12233/memory.csv)、[生成速度](kv-b12233/speed.csv)和[逐题查表结果](kv-b12233/retrieval.csv)。速度降幅以本轮同一模型、同一历史长度的 FP16 均值为基准。
 
@@ -36,7 +45,7 @@
 | Qwen2.5-3B | 1.95 GiB | 945.4 | **26.87** | 55% |
 | Qwen2.5-7B | 4.36 GiB | 438.1 | **13.67** | 63% |
 
-效率随体积单调上升（49% → 55% → 63%），固定开销被摊薄——**可以当估算工具用**。
+带宽效率是用模型字节数和标称带宽估算的比值。未直接测 DRAM 流量，不能从这三行推断其他模型的速度。
 
 ### 上下文 2K/4K/8K（3B / 7B）
 
@@ -47,16 +56,11 @@
 
 生成几乎不掉，**掉的是预填充**（8K 深度 pp 掉 17–23%）。KV 单价：36 KiB/token（3B）、56 KiB/token（7B）。
 
-### 后端对比（同 7B）
+### 早期 7B 测量的计时区别
 
-| 后端 | 量化 | 生成速度 |
-|---|---|---|
-| llama.cpp CUDA | Q4_K_M | 13.63 |
-| MLC-LLM 0.20.0 | q4f16_1 | **15.92** |
-| NVIDIA 官方公布 | INT4 + MLC 0.1.4 | 21.80 |
-
-官方数字复现不出来，剩余 37% 归因于 MLC 0.1.4 旧内核 + q4f16_ft 量化，二者均不可得。
-证据在 [results/mlc/](results/mlc/)。
+- [MLC 聊天请求](results/mlc/mlc_bench3.log)生成 256 个 token 用时 16.08 秒，15.92 tok/s 包含输入处理。
+- [12 月 4 日流式测试](results/mlc-official-repro.log)分块为 256，四条续写解码均值 16.19 tok/s。参考脚本使用 1,024。
+- [Jetson AI Lab](https://www.jetson-ai-lab.com/archive/benchmarks.html)列 21.75 tok/s。12 月 19 日[按 1,024 分块重新编译](speed-20261219/raw/chunk/session.log)后均值仍低约 25.9%。版本、量化和计时方法未完全对齐，差距原因未定。
 
 ## 文件
 
@@ -66,8 +70,8 @@
 | `env-check.sh` | 测速前自检：频率锁定、显存、可用内存、温度 |
 | `bench-llama-cpp-all.sh` | 三模型统一测速 |
 | `bench-ctx.sh` | 上下文 2K/4K/8K 的速度与内存 |
-| `bench-mlc-official.py` | 按 NVIDIA 官方脚本参数复现 MLC 测试 |
-| `power-sampler.sh` | INA3221 功耗采样（tegrastats） |
+| `bench-mlc-official.py` | 12 月 4 日旧测试，分块 256，按流事件计时 |
+| `power-sampler.sh` | 旧版 INA3221 功耗采样（sysfs） |
 | `results/` | 原始输出：`ctx/` 上下文、`mlc/` 复现日志、功耗 CSV |
 
 ## 怎么跑

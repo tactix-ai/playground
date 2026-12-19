@@ -1,0 +1,34 @@
+    ),
+    "O1": OptimizationFlags(
+        flashinfer=False,
+        cublas_gemm=True,
+        faster_transformer=True,
+        cudagraph=False,
+        cutlass=True,
+    ),
+    "O2": OptimizationFlags(
+        flashinfer=True,
+        cublas_gemm=True,
+        faster_transformer=False,
+        cudagraph=True,
+        cutlass=True,
+        ipc_allreduce_strategy=IPCAllReduceStrategyType.NONE,
+    ),
+    "O3": OptimizationFlags(
+        flashinfer=True,
+        cublas_gemm=True,
+        faster_transformer=True,
+        cudagraph=True,
+        cutlass=True,
+        ipc_allreduce_strategy=IPCAllReduceStrategyType.AUTO,
+    ),
+}
+91:        default="O2",
+30:        and "prefill_chunk_size" when they are not explicitly specified.
+45:        "prefill_chunk_size" to override the automatic inferred values.
+88:    prefill_chunk_size : Optional[int]
+118:    prefix_cache_mode : Literal["disable", "radix"]
+123:    prefix_cache_max_num_recycling_seqs: Optional[int]
+149:    prefill_chunk_size: Optional[int] = None
+157:    prefix_cache_mode: Literal["disable", "radix"] = "radix"
+158:    prefix_cache_max_num_recycling_seqs: Optional[int] = None

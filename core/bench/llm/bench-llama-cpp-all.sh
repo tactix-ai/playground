@@ -11,7 +11,7 @@ MODELS=${MODELS:-$HOME/models}
 # -p 512   预填充 512 token（测 pp）
 # -n 128   生成 128 token（测 tg）
 # -r 3     重复 3 次取平均
-# -ngl 99  全部层卸载到 GPU —— 不写这个会退化成纯 CPU 推理，慢一个数量级
+# -ngl 99  请求尽量将模型层卸载到 GPU，省略时取决于构建的默认设置
 # -o md    输出 markdown 表格
 "$LLAMA_DIR/build/bin/llama-bench" \
   -m "$MODELS/qwen2.5-1.5b-instruct-q4_k_m.gguf" \

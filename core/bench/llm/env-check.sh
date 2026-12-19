@@ -41,10 +41,10 @@ fi
 echo
 echo "[3] 可用内存"
 if [ "$MEM_AVAIL" -ge 5000 ]; then
-  printf "  ✅ %-22s %s MB\n" "可用内存" "$MEM_AVAIL"
+  printf "  ✅ %-22s %s MiB\n" "可用内存" "$MEM_AVAIL"
   ok=$((ok+1))
 else
-  printf "  ⚠️  %-22s %s MB   (MLC 7B 需要 ≥5300 MB，否则会静默卡死)\n" "可用内存" "$MEM_AVAIL"
+  printf "  ⚠️  %-22s %s MiB   (低于本脚本的基准准备值，请查看实际负载和 Swap，不能据此判定 OOM)\n" "可用内存" "$MEM_AVAIL"
   bad=$((bad+1))
 fi
 

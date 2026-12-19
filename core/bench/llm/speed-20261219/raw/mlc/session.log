@@ -1,0 +1,53 @@
+repro
+2026-12-19T21:39:24+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2147        4224          17        1247        5236
+Swap:           3809         199        3610
+1020000000
+1020000000
+repro rc=0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2019        5157          13         443        5288
+Swap:           3809         388        3421
+default
+2026-12-19T21:40:10+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2019        5157          13         443        5287
+Swap:           3809         388        3421
+1020000000
+1020000000
+default rc=0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2020        4707          14         891        5373
+Swap:           3809         388        3421
+o3
+2026-12-19T21:40:55+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2020        4707          14         892        5373
+Swap:           3809         388        3421
+1020000000
+1020000000
+o3 rc=0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2022        4711          13         886        5375
+Swap:           3809         403        3406
+chat
+2026-12-19T21:41:40+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2022        4711          13         886        5375
+Swap:           3809         403        3406
+1020000000
+1020000000
+chat rc=0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1954        5281           9         383        5363
+Swap:           3809         500        3309
+exit=0

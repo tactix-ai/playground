@@ -1,0 +1,60 @@
+2026-12-19T21:48:46+08:00
+NV Power Mode: 15W
+0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1920        3883           9        1815        5470
+Swap:           3809         521        3288
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+1497600
+1497600
+612000000
+612000000
+612000000
+/sys/class/hwmon/hwmon3/oc1_event_cnt:0
+/sys/class/hwmon/hwmon3/oc2_event_cnt:0
+/sys/class/hwmon/hwmon3/oc3_event_cnt:1063
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7619 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7619 MiB
+version: 0.9.0-dev (build 0, commit unknown)
+built with GNU 11.4.0 for Linux aarch64
+7b
+2026-12-19T21:48:46+08:00
+NV Power Mode: 15W
+0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1923        3854           9        1841        5467
+Swap:           3809         521        3288
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+1497600
+1497600
+612000000
+612000000
+612000000
+/sys/class/hwmon/hwmon3/oc1_event_cnt:0
+/sys/class/hwmon/hwmon3/oc2_event_cnt:0
+/sys/class/hwmon/hwmon3/oc3_event_cnt:1063
+mode-0/7b seconds J W tok/s tok/J
+14.643769566 211.89440090296108 14.469935486757379 8.74091875203986 0.6040744798094912
+14.641452588 212.09605101919345 14.485997871073627 8.742301983404818 0.6035001565796091
+14.634087404 212.5069113683145 14.521364093413096 8.746701893075558 0.6023333508346554
+14.634119791 212.2229116484809 14.50192527322335 8.746682535612436 0.6031394018946221
+14.63607633 212.6744275611872 14.53083618628458 8.745513286073441 0.6018589139645101
+mean 14.6379011358 212.27894050002743 14.502011782150406 8.744423690041224 0.6029812606165776
+sd 0.004450402248327682 0.31338443980582514 0.024953455586393215 0.0026582908671751986 0.0008900616524915975
+total tok/J 0.6029802094286573
+2026-12-19T21:50:18+08:00
+NV Power Mode: 15W
+0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1914        4279           9        1426        5478
+Swap:           3809         530        3279
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+1497600
+1497600
+612000000
+612000000
+612000000
+/sys/class/hwmon/hwmon3/oc1_event_cnt:0
+/sys/class/hwmon/hwmon3/oc2_event_cnt:0
+/sys/class/hwmon/hwmon3/oc3_event_cnt:1063
+exit=0

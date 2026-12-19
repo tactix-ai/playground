@@ -1,0 +1,14 @@
+2026-12-19T21:39:24+08:00
+NV Power Mode: MAXN_SUPER
+2
+2026-12-19T21:42:22+08:00
+[12/19/2026-21:42:25] [I] [TRT] Producer name:    pytorch
+[12/19/2026-21:42:25] [I] [TRT] Producer version: 2.9.1
+[12/19/2026-21:42:25] [I] [TRT] Domain:
+[12/19/2026-21:42:25] [I] [TRT] Model version:    0
+[12/19/2026-21:42:25] [I] [TRT] Doc string:
+[12/19/2026-21:42:25] [I] [TRT] ----------------------------------------------------------------
+[12/19/2026-21:42:25] [I] Finished parsing network model. Parse time: 0.0488199
+[12/19/2026-21:42:25] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+2026-12-19T21:47:23+08:00
+exit=0

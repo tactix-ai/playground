@@ -1,0 +1,14 @@
+chat
+2026-12-19T21:59:37+08:00
+NV Power Mode: MAXN_SUPER
+2
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2429        4766           7         423        4897
+Swap:           3809         611        3198
+1020000000
+1020000000
+chat rc=0
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2131        5108           7         379        5271
+Swap:           3809         931        2878
+exit=0
