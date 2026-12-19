@@ -3,6 +3,8 @@
 本机实测，不是引用。配套文章：[《Jetson Orin Nano 跑 Qwen2.5-7B：官方 21.8 tok/s，我只测出 16.2》](https://juejin.cn/post/7715772843460362278) ｜ 编译指南：[《Jetson Orin Nano 8GB 编译 llama.cpp CUDA 版》](https://juejin.cn/post/7716844684623282186)。
 最新的[上下文复测、脚本与日志](context-b12233/)使用 b12233（2026-12-18）。此前的 [12 月 4 日报告](results-ctx.md)保留供追溯。两次实验的速度数据请分别查看。
 
+[KV 缓存量化复测](kv-b12233/)使用同一版 llama.cpp，分别对照 Qwen2.5-3B 和 7B 的 FP16 与 Q8_0。查看[容量](kv-b12233/memory.csv)、[生成速度](kv-b12233/speed.csv)和[逐题查表结果](kv-b12233/retrieval.csv)。速度降幅以本轮同一模型、同一历史长度的 FP16 均值为基准。
+
 早期基线的编译源码：2026-11-26 的 `master` 快照（39,798,018 字节，sha256 `c9871003a5ac18ffe08b57b53566c642527f8564d1227c342f905ec933248caa`）。
 `master` 会漂移，严格复现以 sha256 为准——**tag 号大不代表代码新**，见下。
 

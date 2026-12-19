@@ -1,0 +1,10 @@
+2026-12-18T21:19:31+08:00
+nvidia-jetpack	6.2.1+b38
+nvidia-jetpack-runtime	6.2.1+b38
+nvidia-l4t-core	36.4.3-20250107174145
+nvidia-l4t-kernel	5.15.148-tegra-36.4.3-20250107174145
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+{
+   "cuda" : {
+      "name" : "CUDA SDK",
+      "version" : "12.6.11"

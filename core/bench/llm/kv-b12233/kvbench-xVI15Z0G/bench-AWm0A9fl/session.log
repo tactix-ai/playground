@@ -1,0 +1,111 @@
+2026-12-18T21:04:43+08:00
+NV Power Mode: MAXN_SUPER
+2
+# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025
+{
+   "cuda" : {
+      "name" : "CUDA SDK",
+      "version" : "12.6.11"
+1728000
+1728000
+1020000000
+1020000000
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7619 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7619 MiB
+version: 0.9.0-dev (build 0, commit unknown)
+built with GNU 11.4.0 for Linux aarch64
+GGML_CUDA_FA:BOOL=ON
+GGML_CUDA_FA_ALL_QUANTS:BOOL=OFF
+GGML_CUDA_FA_QUANTS:STRING=q4_0-q4_0;q8_0-q8_0;f16-f16;bf16-bf16
+438b561f3ff09a7e5db777ef64da5803127b9df55c37864d2d94499f359f390d  $HOME/tagtest-b12233/llama.cpp/build/bin/llama-bench
+dac7440b7287e9c2cace9cf99b9e5d5a2cbcc5b654e92d6223c9cc7f68260d28  $HOME/tagtest-b12233/llama.cpp/build/bin/llama-server
+047765ad2fd47b1ecc05f31d02823385b61aff8e569ae162033f11d7a1a99b12  $HOME/tagtest-b12233/llama.cpp/build/bin/libggml-cuda.so
+910acc472304d7314dd729b59afda1bc2d7f272b52ea26cd88cbeca65ae9a61f  $HOME/tagtest-b12233/llama.cpp/build/bin/libllama.so
+3b f16 capacity
+2026-12-18T21:04:44+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2144        4870          11         605        5249
+Swap:           3809         720        3089
+44531
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 93
+llama_kv_cache: size =  288.00 MiB (  8192 cells,  36 layers,  1/1 seqs), K (f16):  144.00 MiB, V (f16):  144.00 MiB
+3b q8_0 capacity
+2026-12-18T21:04:57+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2150        2847          11        2622        5240
+Swap:           3809         719        3090
+47187
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 93
+llama_kv_cache: size =  153.00 MiB (  8192 cells,  36 layers,  1/1 seqs), K (q8_0):   76.50 MiB, V (q8_0):   76.50 MiB
+7b f16 capacity
+2026-12-18T21:05:09+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2146        2850          11        2622        5244
+Swap:           3809         719        3090
+48500
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 93
+llama_kv_cache: size =  448.00 MiB (  8192 cells,  28 layers,  1/1 seqs), K (f16):  224.00 MiB, V (f16):  224.00 MiB
+7b q8_0 capacity
+2026-12-18T21:05:36+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2025        5344          10         249        5358
+Swap:           3809         879        2930
+50406
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 94
+llama_kv_cache: size =  238.00 MiB (  8192 cells,  28 layers,  1/1 seqs), K (q8_0):  119.00 MiB, V (q8_0):  119.00 MiB
+3b-f16 speed
+2026-12-18T21:06:03+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2024        4726          10         868        5371
+Swap:           3809         884        2925
+51718
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 94
+3b-q8_0 speed
+2026-12-18T21:07:11+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2024        2920          10        2674        5372
+Swap:           3809         886        2923
+55031
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 94
+7b-q8_0 speed
+2026-12-18T21:08:24+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        2032        2910          10        2676        5364
+Swap:           3809         886        2923
+55937
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 94
+7b-f16 speed
+2026-12-18T21:10:43+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1920        4821           8         878        5478
+Swap:           3809        1034        2775
+56687
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 235
+2026-12-18T21:12:52+08:00
+               total        used        free      shared  buff/cache   available
+Mem:            7619        1895        5489           7         234        5508
+Swap:           3809        1056        2753
+55968
+/sys/class/hwmon/hwmon3/oc1_event_cnt 0
+/sys/class/hwmon/hwmon3/oc2_event_cnt 0
+/sys/class/hwmon/hwmon3/oc3_event_cnt 318
+626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d  $HOME/models/qwen2.5-3b-instruct-q4_k_m.gguf
+dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db  $HOME/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf
+539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a  $HOME/models/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf
+exit=0

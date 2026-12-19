@@ -1,0 +1,7 @@
+Jetson / 2026-12-18 / existing b12233 build
+llama.cpp.tar.gz SHA-256
+76572f95d0ce2b7603fe77d472d29f7df9f0f9c12ae126d8b167252212e8babe
+gzip -dc llama.cpp.tar.gz | git get-tar-commit-id
+5f490d7bfe78844e6390c869454c149fd7e003a8
+llama-bench SHA-256
+438b561f3ff09a7e5db777ef64da5803127b9df55c37864d2d94499f359f390d

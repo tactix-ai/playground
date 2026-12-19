@@ -15,6 +15,7 @@
 - [x] llama.cpp CUDA 编译，三模型测速（1.5B 44.39 / 3B 26.87 / 7B 13.67 tok/s，Q4_K_M）
 - [x] MLC-LLM 0.20 跑通：同 7B **15.92 tok/s**，官方 21.8 复现不出来（差 37%）
 - [x] [llama.cpp b12233 上下文复测](core/bench/llm/context-b12233/) · 4K 扩到 8K 时，Qwen2.5-3B 和 7B 的 FP16 KV 缓存分别多占 144 MiB 和 224 MiB
+- [x] [llama.cpp b12233 KV 缓存量化](core/bench/llm/kv-b12233/) · Qwen2.5-7B 在 8K 窗口下把 K 和 V 从 FP16 换成 Q8_0，KV 缓冲区从 448 MiB 降至 238 MiB。
 - [x] faster-whisper small 中文 CER **10.04%**（AISHELL-1 test，1,000 条），单句延迟 3.6 s
 - [x] TensorRT 转 YOLOv11n：**210.6 FPS** @ 640×640 fp16，latency 5.25 ms
 - [x] 功耗与温度：7B 推理平均 15.17 W / 峰值 19.81 W，非功率墙
