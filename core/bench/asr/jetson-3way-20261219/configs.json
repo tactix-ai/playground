@@ -1,0 +1,88 @@
+{
+  "paraformer": {
+    "model": "paraformer",
+    "threads": 4,
+    "beam": null,
+    "itn": null,
+    "awgn_db": null,
+    "p95": "nearest-rank",
+    "input": "float32 PCM16/32768 single channel 16 kHz",
+    "hardware": "aarch64",
+    "python": "3.10.12",
+    "versions": {
+      "numpy": "1.26.4",
+      "sherpa_onnx": "2.0.4",
+      "opencc-python-reimplemented": "0.1.7"
+    },
+    "language": "zh",
+    "model_sha256": {
+      "model.int8.onnx": "f36a0433bcf096bd6d6f11b80a3ac8bed110bdca632fe0d731df8d1a84475945",
+      "tokens.txt": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6"
+    },
+    "script_sha256": {
+      "lab_asr.py": "6b0ef16cef92deed31e177816d1794b203b3c2556a7eee3cc15d0e7333353934",
+      "bench.py": "c402e317c2ca2e067b497c1d9c761592a266e1c9f47b2b6b75123f9e94499980",
+      "score.py": "6b7210456cef8867286d7af046f0ed500478d363bf923041e4ebe168168faf18",
+      "manifest.csv": "931c1448c2499e78431cde78ffd8b26df464eaa03c92dbe250a587a67717d99a"
+    }
+  },
+  "sensevoice": {
+    "model": "sensevoice",
+    "threads": 4,
+    "beam": null,
+    "itn": false,
+    "awgn_db": null,
+    "p95": "nearest-rank",
+    "input": "float32 PCM16/32768 single channel 16 kHz",
+    "hardware": "aarch64",
+    "python": "3.10.12",
+    "versions": {
+      "numpy": "1.26.4",
+      "sherpa_onnx": "2.0.4",
+      "opencc-python-reimplemented": "0.1.7"
+    },
+    "language": "zh",
+    "model_sha256": {
+      "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+      "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+    },
+    "script_sha256": {
+      "lab_asr.py": "6b0ef16cef92deed31e177816d1794b203b3c2556a7eee3cc15d0e7333353934",
+      "bench.py": "c402e317c2ca2e067b497c1d9c761592a266e1c9f47b2b6b75123f9e94499980",
+      "score.py": "6b7210456cef8867286d7af046f0ed500478d363bf923041e4ebe168168faf18",
+      "manifest.csv": "931c1448c2499e78431cde78ffd8b26df464eaa03c92dbe250a587a67717d99a"
+    }
+  },
+  "fw-small": {
+    "model": "fw-small",
+    "threads": 4,
+    "beam": 5,
+    "itn": null,
+    "awgn_db": null,
+    "p95": "nearest-rank",
+    "input": "float32 PCM16/32768 single channel 16 kHz",
+    "hardware": "aarch64",
+    "python": "3.10.12",
+    "versions": {
+      "numpy": "1.26.4",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.1",
+      "opencc-python-reimplemented": "0.1.7"
+    },
+    "language": "zh",
+    "model_sha256": {
+      "README.md": "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8",
+      "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "configuration.json": "38a052799e44f23ab0eafcb31ffe9b05d9bca18d56c0a471cd99f788b9ffbbfa",
+      "model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    },
+    "script_sha256": {
+      "lab_asr.py": "6b0ef16cef92deed31e177816d1794b203b3c2556a7eee3cc15d0e7333353934",
+      "bench.py": "c402e317c2ca2e067b497c1d9c761592a266e1c9f47b2b6b75123f9e94499980",
+      "score.py": "6b7210456cef8867286d7af046f0ed500478d363bf923041e4ebe168168faf18",
+      "manifest.csv": "931c1448c2499e78431cde78ffd8b26df464eaa03c92dbe250a587a67717d99a"
+    }
+  }
+}
