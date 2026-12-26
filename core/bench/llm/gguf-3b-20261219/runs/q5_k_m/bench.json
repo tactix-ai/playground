@@ -1,0 +1,48 @@
+[
+  {
+    "model_filename": "qwen2.5-3b-instruct-q5_k_m.gguf",
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 0,
+    "samples_ns": [
+      573019771,
+      566096356,
+      565478636,
+      564969562,
+      565055389
+    ],
+    "n_threads": 6,
+    "n_gpu_layers": 99,
+    "type_k": "f16",
+    "type_v": "f16",
+    "flash_attn": 1,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "backends": "CUDA",
+    "model_size": 2432784384,
+    "no_kv_offload": false
+  },
+  {
+    "model_filename": "qwen2.5-3b-instruct-q5_k_m.gguf",
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "samples_ns": [
+      5850664146,
+      5816501604,
+      5816292531,
+      5816650103,
+      5816103548
+    ],
+    "n_threads": 6,
+    "n_gpu_layers": 99,
+    "type_k": "f16",
+    "type_v": "f16",
+    "flash_attn": 1,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "backends": "CUDA",
+    "model_size": 2432784384,
+    "no_kv_offload": false
+  }
+]

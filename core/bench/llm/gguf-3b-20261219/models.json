@@ -1,0 +1,32 @@
+{
+  "q3_k_m": {
+    "file": "qwen2.5-3b-instruct-q3_k_m.gguf",
+    "sha256": "ba8627a48c2bddefac2f995caf7887551304f26a72137fb94b74449121d0df4e",
+    "bytes": 1724178848,
+    "revision": "4f524e37fc494cea95ce8868029df33b64b0f67b"
+  },
+  "q4_0": {
+    "file": "qwen2.5-3b-instruct-q4_0.gguf",
+    "sha256": "670d82d0fbee6289b661eb323612c65bd2e97ec8c65cdbd9131aa44d30e9816a",
+    "bytes": 1997879712,
+    "revision": "4f524e37fc494cea95ce8868029df33b64b0f67b"
+  },
+  "q4_k_m": {
+    "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "bytes": 2104932768,
+    "revision": "4f524e37fc494cea95ce8868029df33b64b0f67b"
+  },
+  "q5_k_m": {
+    "file": "qwen2.5-3b-instruct-q5_k_m.gguf",
+    "sha256": "2c63dde5f2c9ab1fd64d47dee2d34dade6ba9ff62442d1d20b5342310c982081",
+    "bytes": 2438740384,
+    "revision": "4f524e37fc494cea95ce8868029df33b64b0f67b"
+  },
+  "q8_0": {
+    "file": "qwen2.5-3b-instruct-q8_0.gguf",
+    "sha256": "6dcc22694c8654b045ec40bbe350212b88893fd9010e8474bae5b19a43578ba1",
+    "bytes": 3616088480,
+    "revision": "4f524e37fc494cea95ce8868029df33b64b0f67b"
+  }
+}
