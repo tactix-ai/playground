@@ -1,0 +1,28 @@
+{
+  "backend": "paraformer",
+  "asr_threads": 4,
+  "llm": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "llm_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "server_sha256": "dac7440b7287e9c2cace9cf99b9e5d5a2cbcc5b654e92d6223c9cc7f68260d28",
+  "prompt": "你是离线中文语音测试程序，不能实际操作设备。将用户指令复述成简短自然的中文，保留动作、对象、地点、数值和否定词。第一句只复述指令，以句号结尾。第二句只说「仅作模拟。」。不输出引号、解释、列表或其他内容。听不清时说「请再说一遍。」",
+  "cases": 12,
+  "repeats": 1,
+  "mode": "both",
+  "clock": "time.perf_counter",
+  "inputs_sha256": "f8b04e547647d44211c6cc97d5f69d69d88535f4ef71125ae935a53c8a08540a",
+  "tts": {
+    "model": "zh_CN-huayan-medium.onnx",
+    "hashes": {
+      "": "9929917bf8cabb26fd528ea44d3a6699c11e87317a14765312420be230be0f3d",
+      ".json": "d521dc45504a8ccc99e325822b35946dd701840bfb07e3dbb31a40929ed6a82b"
+    },
+    "piper": "1.3.0",
+    "onnxruntime": "1.23.2",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "threads": 2,
+    "noise_scale": 0,
+    "noise_w_scale": 0
+  }
+}
